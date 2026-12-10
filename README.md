@@ -19,9 +19,9 @@ Naskah akademik lengkap (dengan sampul, daftar isi, sembilan bab, daftar pustaka
 
 ## Cara kerja simulator
 
-Skor kesesuaian = K (agenda negara) + M (mitra teridentifikasi) + D (rekam jejak dosen) + B (kesiapan bahasa) + R (akses dan stabilitas), masing-masing 1–3. Tier A 13–15, B 10–12, C 5–9. Klaster:
+Skor kesesuaian = K (agenda negara) + M (mitra teridentifikasi) + D (rekam jejak prodi) + B (kesiapan bahasa) + R (akses dan stabilitas), masing-masing 1–3. Tier A 13–15, B 10–12, C 5–9. Klaster:
 
-- **P1 Jalankan 2027** — skor 13–15, daring.
+- **P1 Jalankan lebih dulu** — skor 13–15, daring.
 - **P2 Siapkan 2028** — skor 10–12, daring.
 - **P3 Mobilitas terpilih** — kegiatan fisik atau penerimaan, hanya ke negara dengan akses baik.
 - **P4 Penjajakan** — skor 5–9, atau kegiatan fisik ke negara transisi (Mali, Guinea-Bissau).
