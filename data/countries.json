@@ -123,7 +123,7 @@
     "pop": 8.82, "gdp": 7.71, "gdppc": 874, "growth": 4.8, "hdi": 0.503, "mys": 3.6, "ger": "2,0% (2002)",
     "politics": "Presiden Julius Maada Bio",
     "agenda": "Feed Salone dan rencana 2024–2030: pangan dan modal manusia",
-    "fields": "Usaha pangan, layanan publik, agroteknologi",
+    "fields": "Usaha pangan, layanan publik, pertanian",
     "products": [
       {"name": "Mineral", "fact": "Pertambangan menyumbang lebih dari 70% pendapatan ekspor (bijih besi, rutil, berlian, bauksit, emas).", "src": "https://www.trade.gov/country-commercial-guides/sierra-leone-market-opportunities-1", "srcLabel": "trade.gov"},
       {"name": "Beras dan pangan", "fact": "Sierra Leone mengimpor 361.000 ton beras senilai US$160 juta pada 2024, sehingga swasembada pangan menjadi prioritas.", "src": "https://www.trade.gov/country-commercial-guides/sierra-leone-agriculture-sector", "srcLabel": "trade.gov"},
