@@ -2,6 +2,8 @@
 
 Bahan kajian peluang kerja sama Universitas Merdeka Malang dengan delapan negara akreditasi KBRI Dakar: Senegal, Pantai Gading, Mali, Guinea, Gambia, Sierra Leone, Guinea-Bissau, dan Cabo Verde. Disusun untuk Wakil Rektor Bidang Kerja Sama, Desember 2026.
 
+**Aplikasi daring (GitHub Pages):** https://pindotutuko-hub.github.io/dakar/ — diterbitkan dari branch `gh-pages`, yang disamakan dengan `main` setiap pembaruan.
+
 ## Isi repo
 
 | Berkas | Isi |
