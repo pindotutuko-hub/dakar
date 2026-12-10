@@ -8,8 +8,9 @@ Bahan kajian peluang kerja sama Universitas Merdeka Malang dengan delapan negara
 
 | Berkas | Isi |
 | --- | --- |
-| `index.html` | Portal interaktif satu berkas: presentasi 18 slide, peta bergeotag (57 titik: KBRI, kampus, pemerintahan, industri, masalah infrastruktur, pasar), klaster prioritas daring/fisik, simulator kerja sama Tri Dharma, profil UPPS–prodi–dosen–unit, program usulan, profil negara, dan daftar sumber. Buka langsung di peramban, tanpa server. |
-| `Paparan_Kerja_Sama_UNMER_Malang_KBRI_Dakar.pptx` | Paparan PowerPoint 37 slide dengan catatan penyaji. |
+| `index.html` | Portal interaktif satu berkas: pencarian global, presentasi 21 slide, peta bergeotag dengan pencarian (57 titik: KBRI, kampus, pemerintahan, industri, masalah infrastruktur, pasar; foto Wikimedia Commons dan ringkasan Wikipedia dimuat saat titik dibuka), klaster prioritas daring/fisik, simulator kerja sama Tri Dharma, profil UPPS–prodi–dosen–unit, program usulan, profil negara, dan daftar sumber. Buka langsung di peramban, tanpa server. |
+| `Paparan_Kerja_Sama_UNMER_Malang_KBRI_Dakar.pptx` | Paparan PowerPoint 40 slide dengan catatan penyaji. |
+| `Naskah_Akademik_Kerja_Sama_UNMER_Malang_KBRI_Dakar.pdf` | Naskah akademik dalam bentuk buku (A4, 46 halaman): sampul, kata pengantar, daftar isi, Bab I–IX, daftar pustaka, lampiran. |
 | `data/countries.json` | Profil delapan negara: indikator, produk unggulan, calon mitra, lembaga penjaminan mutu, masalah kota, usulan KBRI, tingkat akses dan stabilitas, beserta tautan sumber. |
 | `data/locations.json` | 57 geotag (koordinat tingkat kota atau kawasan) dengan kategori, catatan, dan sumber. |
 | `assets/` | Peta wilayah statis, ilustrasi alur kerja sama, linimasa 2027–2029, dan foto Perpustakaan UCAD (CC BY-SA 3.0). |
