@@ -1,2 +1,1 @@
-Letakkan ikon resmi SDGs PBB di folder ini dengan nama sdg-01.png sampai sdg-17.png.
-Sumber: https://www.un.org/sustainabledevelopment/news/communications-material/
+Ikon tujuan SDGs 1-17 (sdg-01.png ... sdg-17.png) dipotong dari poster "Sustainable Development Goals - Transforming Our World: The 2030 Agenda for Sustainable Development" (sustainabledevelopment.un.org/topics/sdgs) yang diberikan pemilik situs. Dipakai untuk tujuan informasi non-komersial sesuai pedoman PBB; ikon tidak diubah selain dipotong melingkar dan diperkecil.
