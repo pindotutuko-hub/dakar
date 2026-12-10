@@ -1044,7 +1044,7 @@ img.fit{width:100%;height:auto;border-radius:10px;display:block}
 <!-- ============ PETA ============ -->
 <style>
 .maplay{display:grid;gap:16px;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);align-items:start}@media(max-width:900px){.maplay{grid-template-columns:1fr}}
-.mapbox{background:var(--sea);border:1px solid var(--line);border-radius:14px;overflow:hidden;position:relative}.mapbox svg{display:block;width:100%;height:auto;touch-action:manipulation}
+.mapbox{background:var(--sea);border:1px solid var(--line);border-radius:14px;overflow:hidden;position:relative}.mapbox>svg{display:block;width:100%;height:auto;touch-action:manipulation}
 .lmap{height:min(70vh,620px);min-height:380px;width:100%;background:var(--sea);font:inherit}.lmap .leaflet-control-attribution{font-size:11px}.lmap .leaflet-tooltip{font:600 13px/1.3 inherit}
 .mki{background:none;border:0}.mki svg{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 1px 1.5px #0006)}.mki:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:50%}
 .nki{background:none;border:0}.nki span{display:flex;align-items:center;justify-content:center;width:100%;height:100%;border-radius:50%;color:#fff;font:700 11px/1 system-ui,sans-serif;border:2px solid #fff;box-shadow:0 1px 3px #0007}.nki:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:50%}
@@ -1596,7 +1596,7 @@ const big = $('#bigMap');
 function drawMap(){
   if(!hasL()){ if(!mapReady){ big.innerHTML = '<p class="sm" style="padding:16px">Peta interaktif memerlukan pustaka Leaflet yang belum termuat. Muat ulang halaman, atau gunakan daftar titik di panel samping.</p>'; mapReady = true; panelOverview(); } return; }
   if(!LM){
-    LM = L.map(big, {worldCopyJump: true, minZoom: 2, maxZoom: 18, zoomSnap: 0.5});
+    LM = L.map(big, {worldCopyJump: true, minZoom: 2, maxZoom: 18, zoomSnap: 0.5}); window.__maps = window.__maps || {}; window.__maps.dakar = LM;
     LM.fitBounds(L.geoJSON(GEO8).getBounds(), {padding: [10, 10]});
     baseLayers(LM);
     LMcty = L.geoJSON(GEO8, {style: f => ({color: '#ffffff', weight: 1.5, fillColor: BLOCHEX[byId[f.properties.id].bloc], fillOpacity: .3}), onEachFeature: (f, ly) => { ly.on('click', () => selectCountry(f.properties.id)); ly.bindTooltip(esc(byId[f.properties.id].name), {sticky: true}); }}).addTo(LM);
@@ -3460,7 +3460,7 @@ function drawNet(){
   if(!netReady){ netStats(); netReady = true; netRender(); }
   if(!hasL()){ $('#netMap').innerHTML = '<p class="sm" style="padding:16px">Peta memerlukan pustaka Leaflet yang belum termuat. Daftar kegiatan di bawah tetap dapat dipakai.</p>'; return; }
   if(!NM){
-    NM = L.map($('#netMap'), {worldCopyJump: true, minZoom: 2, maxZoom: 18, zoomSnap: 0.5});
+    NM = L.map($('#netMap'), {worldCopyJump: true, minZoom: 2, maxZoom: 18, zoomSnap: 0.5}); window.__maps = window.__maps || {}; window.__maps.net = NM;
     NM.fitBounds(L.latLngBounds(NET.partners.map(p => [p.lat, p.lon]).concat([[NET.hub.lat, NET.hub.lon]])).pad(0.05), {padding: [10, 10]});
     baseLayers(NM);
     NMlines = L.layerGroup().addTo(NM);
