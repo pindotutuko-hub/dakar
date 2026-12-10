@@ -41,13 +41,16 @@ button.pri{background:var(--band);color:#fff;border-color:var(--band)}
 .nav{display:flex;gap:4px;overflow-x:auto;flex:1;scrollbar-width:none}.nav a{flex:none;color:#e5f2ee;text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:600;font-size:14.5px}
 .nav a[aria-current=page]{background:#ffffff22;color:#fff;box-shadow:inset 0 -3px 0 #ffd27a}
 .view{display:none}.view.on{display:block}
-.gs{position:relative;flex:0 1 220px;margin-left:auto}.gs input{width:100%;min-height:40px;border-radius:10px;border:1px solid #ffffff55;background:#ffffff1a;color:#fff;padding:0 12px}.gs input::placeholder{color:#d7ebe5}
+.gs{position:relative;flex:1 1 100%;margin:0 0 8px}.gs input{min-height:38px}.gs input{width:100%;min-height:40px;border-radius:10px;border:1px solid #ffffff55;background:#ffffff1a;color:#fff;padding:0 12px}.gs input::placeholder{color:#d7ebe5}
 .gres{position:absolute;right:0;top:calc(100% + 6px);width:min(560px,92vw);max-height:70vh;overflow:auto;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 32px #0003;padding:6px;z-index:40}
 .gres button{display:block;width:100%;text-align:left;border:0;background:none;min-height:auto;padding:8px 10px;border-radius:8px}.gres button:hover,.gres button:focus-visible{background:light-dark(#eef4f1,#1a2925)}.gres small{display:block;color:var(--mut);font-size:12.5px}
-@media(max-width:900px){.gs{flex:1 1 100%;margin:0 0 8px}}
+@media(min-width:900px){.nav{flex-wrap:wrap;overflow:visible}.nav a{padding:8px 8px;font-size:13.5px}}
+html{scroll-padding-top:calc(var(--hh,80px) + 12px)}.view,.slide{scroll-margin-top:100vh}
+.flash{outline:3px solid var(--gold);outline-offset:2px;transition:outline-color .3s}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 </style>
 <header class="top"><div class="wrap">
-<div class="brand">UNMER Malang <span>×</span> KBRI Dakar</div>
+<div class="brand">UNMER <span>×</span> KBRI Dakar</div>
 <nav class="nav" aria-label="Bagian portal">
 <a href="#beranda">Beranda</a><a href="#presentasi">Presentasi</a><a href="#peta">Peta interaktif</a><a href="#prioritas">Klaster prioritas</a><a href="#simulasi">Simulasi</a><a href="#unmer">UPPS dan prodi</a><a href="#program">Program usulan</a><a href="#negara">Profil negara</a><a href="#sumber">Sumber</a>
 </nav>
@@ -76,7 +79,7 @@ button.pri{background:var(--band);color:#fff;border-color:var(--band)}
 </div></div>
 <div class="wrap band">
 <div class="goto">
-<a href="#presentasi"><b>Presentasi</b><span>18 slide ringkasan naskah, bertaut ke sumber</span></a>
+<a href="#presentasi"><b>Presentasi</b><span><span id="nSlides">21</span> slide ringkasan naskah, bertaut ke sumber</span></a>
 <a href="#peta"><b>Peta interaktif</b><span>Kampus, pemerintahan, DUDI, infrastruktur, pasar</span></a>
 <a href="#prioritas"><b>Klaster prioritas</b><span>Apa yang dikerjakan daring dulu, apa yang fisik</span></a>
 <a href="#simulasi"><b>Simulasi kerja sama</b><span>Uji skenario Tri Dharma per prodi dan negara</span></a>
@@ -98,8 +101,8 @@ button.pri{background:var(--band);color:#fff;border-color:var(--band)}
 .slide{flex:0 0 100%;min-width:0;scroll-snap-align:start;padding:clamp(18px,3vw,40px);min-height:min(78vh,760px);max-height:calc(100vh - 150px);overflow-y:auto}
 .slide .no{font-size:13px;color:var(--mut);font-weight:600}.slide h2{margin-top:4px}
 .two{display:grid;gap:20px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}@media(max-width:860px){.two{grid-template-columns:1fr}}
-.cover{background:var(--band);color:#fff}.cover h2{font-size:clamp(28px,4vw,46px)}.cover a{color:#ffd27a}
-.q4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.q4 div{border:1px solid var(--line);border-radius:10px;padding:12px}.q4 .hot{border:2px solid var(--fr);background:light-dark(#e6f3ef,#173029)}
+.cover{background:var(--band);color:#fff}.cover .no{color:#cfe5de}.cover h2{font-size:clamp(28px,4vw,46px)}.cover a{color:#ffd27a}
+.q4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}@media(max-width:600px){.q4{grid-template-columns:1fr}}.q4 div{border:1px solid var(--line);border-radius:10px;padding:12px}.q4 .hot{border:2px solid var(--fr);background:light-dark(#e6f3ef,#173029)}
 .tl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.tl div{border-top:4px solid var(--fr);padding-top:8px}
 img.fit{width:100%;height:auto;border-radius:10px;display:block}
 </style>
@@ -139,7 +142,7 @@ img.fit{width:100%;height:auto;border-radius:10px;display:block}
 <tr><td><b>P-01 s.d. P-08</b></td><td>Kegiatan pengabdian kepada masyarakat (<a href="#s12">daftar</a>)</td></tr>
 <tr><td><b>G1, G2, G3</b></td><td>Gelombang pelaksanaan 2027, 2028, 2029</td></tr>
 <tr><td><b>P1–P4</b> (tanpa tanda hubung)</td><td>Klaster prioritas: jalankan, siapkan, mobilitas terpilih, penjajakan (<a href="#prioritas">rincian</a>)</td></tr>
-<tr><td><b>IKU 3, 5, 6, 8, 9</b></td><td>Nomor Indikator Kinerja Utama PTS (Kepmendiktisaintek 358/M/KEP/2025)</td></tr>
+<tr><td><b>IKU 3–9</b></td><td>Nomor Indikator Kinerja Utama PTS (Kepmendiktisaintek 358/M/KEP/2025); simulator menampilkan IKU yang relevan untuk tiap kegiatan</td></tr>
 <tr><td><b>K, M, D, B, R</b></td><td>Lima kriteria skor kesesuaian (<a href="#skor">cara membaca</a>)</td></tr>
 </tbody></table></div>
 <div><h3>Singkatan</h3>
@@ -184,7 +187,7 @@ img.fit{width:100%;height:auto;border-radius:10px;display:block}
 
 <article class="slide" id="s7" data-t="Gambaran potensi UNMER"><div class="no"></div>
 <h2>Gambaran: UNMER mengirim metode dan dosen, mitra membawa kasus dan data</h2>
-<svg id="illus" role="img" aria-label="Ilustrasi alur kerja sama UNMER Malang dengan delapan negara" style="width:100%;height:auto"></svg>
+<div class="scroll"><svg id="illus" role="img" aria-label="Ilustrasi alur kerja sama UNMER Malang dengan delapan negara" style="width:100%;min-width:760px;height:auto"></svg></div>
 <p class="sm mut">Ilustrasi skematis. Garis menunjukkan jenis kegiatan yang diusulkan per negara, bukan kerja sama yang sudah berjalan.</p>
 </article>
 
@@ -273,7 +276,7 @@ img.fit{width:100%;height:auto;border-radius:10px;display:block}
 
 <article class="slide" id="s16" data-t="Linimasa"><div class="no"></div>
 <h2>Linimasa 2027–2029</h2>
-<svg id="timeline" role="img" aria-label="Linimasa usulan 2027 sampai 2029" style="width:100%;height:auto"></svg>
+<div class="scroll"><svg id="timeline" role="img" aria-label="Linimasa usulan 2027 sampai 2029" style="width:100%;min-width:760px;height:auto"></svg></div>
 </article>
 
 <article class="slide" id="s17" data-t="Tata kelola dan IKU"><div class="no"></div>
@@ -310,7 +313,7 @@ img.fit{width:100%;height:auto;border-radius:10px;display:block}
 <div class="layers" id="layers"></div>
 <div class="chips" id="ctyChips"></div>
 <div class="maplay">
-<div class="mapbox"><svg id="bigMap" role="img" aria-label="Peta interaktif delapan negara akreditasi KBRI Dakar"></svg></div>
+<div class="mapbox"><svg id="bigMap" role="group" aria-label="Peta interaktif delapan negara akreditasi KBRI Dakar; pilih titik untuk detail"></svg></div>
 <div class="card panel" id="mapPanel" aria-live="polite"></div>
 </div>
 <p class="sm mut">Batas negara: Natural Earth skala 1:50 juta melalui paket world-atlas; garis pantai bersifat skematis pada perbesaran kota. Garis putus merah menghubungkan Dakar dengan ibu kota negara akreditasi.</p>
@@ -359,14 +362,14 @@ ol.steps{padding-left:20px}ol.steps li{margin-bottom:6px}
 <div class="f"><label for="sMode">Mode</label><select id="sMode"><option value="daring">Daring</option><option value="hibrida">Hibrida</option><option value="fisik">Fisik</option></select></div>
 <div class="f"><label for="sU">Peserta UNMER: <span id="vU"></span></label><input type="range" id="sU" min="0" max="60" value="10"></div>
 <div class="f"><label for="sP">Peserta mitra: <span id="vP"></span></label><input type="range" id="sP" min="0" max="60" value="10"></div>
-<div class="f"><label for="sW">Durasi (pekan): <span id="vW"></span></label><input type="range" id="sW" min="1" max="72" value="6"></div>
+<div class="f"><label for="sW">Durasi (pekan): <span id="vW"></span></label><input type="range" id="sW" min="1" max="156" value="6"></div>
 <div class="f"><label for="sStart">Mulai</label><select id="sStart"></select></div>
-<label class="chk"><input type="checkbox" id="sLang" checked> Materi dwibahasa dan penerjemah disiapkan</label>
+<label class="chk"><input type="checkbox" id="sLang"> Materi dwibahasa dan penerjemah disiapkan</label>
 <label class="chk"><input type="checkbox" id="sMou"> Mitra sudah ber-MoU dengan UNMER</label>
 <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><button type="button" class="pri" id="save">Simpan skenario</button><button type="button" id="copy">Salin ringkasan</button></div>
 <p class="sm mut" id="copyMsg" aria-live="polite"></p>
 </form>
-<div class="card" id="simOut" aria-live="polite"></div>
+<div class="card" id="simOut"></div><p id="simStatus" class="sr-only" aria-live="polite"></p>
 </div>
 <div class="card" style="margin-top:16px"><h3>Skenario tersimpan</h3><div class="scroll"><table class="stack" id="savedT"><thead><tr><th>Prodi</th><th>Negara</th><th>Kegiatan</th><th>Mode</th><th class="n">Skor</th><th>Klaster</th><th></th></tr></thead><tbody></tbody></table></div><p class="sm mut" id="savedEmpty">Belum ada skenario. Simpan beberapa untuk membandingkan.</p></div>
 </div></section>
@@ -424,7 +427,7 @@ const fmt = (n, d=0) => Number(n).toLocaleString('id-ID', {minimumFractionDigits
 const CID = C.map(c => c.id), byId = Object.fromEntries(C.map(c => [c.id, c]));
 const blocCol = {fr:'var(--frt)', en:'var(--ent)', pt:'var(--ptt)'};
 const blocName = {fr:'Prancis', en:'Inggris', pt:'Portugis'};
-const CAT = {kbri:['KBRI Dakar','#c8102e'], kampus:['Kampus calon mitra','#1f5fa8'], pemerintah:['Pemerintahan','#1b1b1b'], dudi:['Industri / DUDI','#d99a00'], infra:['Masalah infrastruktur','#cf2e2e'], pasar:['Pasar','#2f8f3e']};
+const CAT = {kbri:['KBRI Dakar','#c8102e'], kampus:['Kampus calon mitra','#1f5fa8'], pemerintah:['Pemerintahan','#4a5560'], dudi:['Industri / DUDI','#d99a00'], infra:['Masalah infrastruktur','#cf2e2e'], pasar:['Pasar','#2f8f3e']};
 
 /* ---------- data program ---------- */
 const CT = [
@@ -473,7 +476,7 @@ const ACT = {
  short:{n:'Kursus singkat di Malang (inbound)',d:'penerimaan',w:3,phys:true,iku:['IKU 5','IKU 9'],out:'Sertifikat kursus dan proyek lapangan di Malang',cost:'Sedang, sebagian tertutup biaya kursus'},
  degree:{n:'Penerimaan mahasiswa bergelar',d:'penerimaan',w:104,phys:true,iku:['IKU 9'],out:'Mahasiswa internasional bergelar dan publikasi tesis',cost:'Sedang (layanan): pendampingan, BIPA, administrasi'}};
 const CL = {
- P1:{n:'Prioritas 1 · Jalankan 2027',c:'#1f7a68',d:'Skor 13–15, mitra teridentifikasi, dapat dijalankan daring dengan biaya rendah.'},
+ P1:{n:'Prioritas 1 · Jalankan lebih dulu',c:'#1f7a68',d:'Skor 13–15, mitra teridentifikasi, daring berbiaya rendah; dimulai sejak 2027 mengikuti gelombang modulnya.'},
  P2:{n:'Prioritas 2 · Siapkan 2028 (daring)',c:'#2b6cb0',d:'Skor 10–12; perlu materi dwibahasa, dokumen kerja sama, atau kepastian stabilitas mitra.'},
  P3:{n:'Prioritas 3 · Mobilitas terpilih 2028–2029',c:'#d99a00',d:'Kegiatan fisik atau penerimaan; hanya ke negara stabil dan setelah mitra aktif dua semester.'},
  P4:{n:'Prioritas 4 · Penjajakan atau tunda',c:'#8a8f8c',d:'Skor 5–9, mitra belum teridentifikasi, atau kegiatan fisik ke negara transisi.'}};
@@ -535,27 +538,29 @@ const UNITS = [
 /* ---------- router ---------- */
 const views = $$('.view').map(v => v.id);
 function route(){
-  let h = decodeURIComponent(location.hash.slice(1)) || 'beranda';
+  let h; try { h = decodeURIComponent(location.hash.slice(1)) || 'beranda'; } catch(e){ h = 'beranda'; }
   let target = document.getElementById(h);
   let view = views.includes(h) ? h : (target ? target.closest('.view')?.id : 'beranda');
   if(!view) view = 'beranda';
   $$('.view').forEach(v => v.classList.toggle('on', v.id === view));
   $$('.nav a').forEach(a => a.setAttribute('aria-current', a.getAttribute('href') === '#'+view ? 'page' : 'false'));
+  const navCur = $('.nav a[aria-current=page]'), navEl = $('.nav'); if(navCur && navEl.scrollWidth > navEl.clientWidth) navEl.scrollLeft = navCur.offsetLeft - navEl.offsetLeft - 16;
   if(view === 'presentasi'){ const s = target && target.classList.contains('slide') ? target : (target ? target.closest('.slide') : null); if(s) goSlide(slides.indexOf(s), false, false); }
   if(view === 'peta') drawMap();
-  if(target && !views.includes(h) && !target.classList.contains('slide')){ setTimeout(() => target.scrollIntoView({block:'center', inline:'nearest'}), 60); if(target.tagName === 'TR'){ target.style.outline = '3px solid var(--gold)'; setTimeout(() => target.style.outline = '', 2400); } }
-  else window.scrollTo(0, 0);
+  if(target && !views.includes(h) && !target.classList.contains('slide')){ setTimeout(() => target.scrollIntoView({block:'start', inline:'nearest'}), 60); if(target.tagName === 'TR' || target.classList.contains('card')){ target.classList.add('flash'); setTimeout(() => target.classList.remove('flash'), 2400); } }
+  else { window.scrollTo(0, 0); setTimeout(() => window.scrollTo(0, 0), 0); }
 }
 addEventListener('hashchange', route);
+const setHH = () => document.documentElement.style.setProperty('--hh', $('.top').offsetHeight + 'px'); setHH(); addEventListener('resize', setHH);
 
 /* ---------- deck ---------- */
 const deck = $('#deck'), slides = $$('.slide');
 slides.forEach((el, i) => { const n = el.querySelector('.no'); if(n) n.textContent = i + 1; });
-let cur = 0;
+let cur = 0, progScroll = 0; $('#nSlides').textContent = slides.length;
 $('#slideSel').innerHTML = slides.map((s, i) => `<option value="${i}">${i+1}. ${esc(s.dataset.t)}</option>`).join('');
-function goSlide(i, push = true, smooth = true){ cur = Math.max(0, Math.min(slides.length - 1, i)); deck.scrollTo({left: cur * deck.clientWidth, behavior: smooth ? 'smooth' : 'instant'}); $('#slideSel').value = cur; $('#slideNo').textContent = `${cur+1} / ${slides.length}`; if(push) history.replaceState(null, '', '#'+slides[cur].id); }
+function goSlide(i, push = true, smooth = true){ cur = Math.max(0, Math.min(slides.length - 1, i)); clearTimeout(progScroll); progScroll = setTimeout(() => { progScroll = 0; }, smooth ? 800 : 50); deck.scrollTo({left: cur * deck.clientWidth, behavior: smooth ? 'smooth' : 'instant'}); $('#slideSel').value = cur; $('#slideNo').textContent = `${cur+1} / ${slides.length}`; if(push) history.replaceState(null, '', '#'+slides[cur].id); }
 $('#prev').onclick = () => goSlide(cur - 1); $('#next').onclick = () => goSlide(cur + 1); $('#slideSel').onchange = e => goSlide(+e.target.value);
-deck.addEventListener('scroll', () => { const i = Math.round(deck.scrollLeft / deck.clientWidth); if(i !== cur){ cur = i; $('#slideSel').value = i; $('#slideNo').textContent = `${i+1} / ${slides.length}`; } }, {passive:true});
+deck.addEventListener('scroll', () => { if(progScroll) return; const i = Math.round(deck.scrollLeft / deck.clientWidth); if(i !== cur){ cur = i; $('#slideSel').value = i; $('#slideNo').textContent = `${i+1} / ${slides.length}`; } }, {passive:true});
 addEventListener('keydown', e => { if(!$('#presentasi').classList.contains('on') || /INPUT|SELECT|TEXTAREA/.test(e.target.tagName)) return; if(e.key === 'ArrowRight'){ e.preventDefault(); goSlide(cur + 1); } if(e.key === 'ArrowLeft'){ e.preventDefault(); goSlide(cur - 1); } });
 
 /* ---------- tabel dan kartu ---------- */
@@ -569,13 +574,13 @@ $('#ctTable2 tbody').innerHTML = CT.map(r => ctRow(r).replace(/ id="[^"]+"/, '')
 $('#rTable tbody').innerHTML = RR.map(r => `<tr><td><b>${r[0]}</b></td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td>${r[3]}</td></tr>`).join('');
 $('#pTable tbody').innerHTML = PP.map(r => `<tr><td><b>${r[0]}</b></td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td>${r[3]}</td></tr>`).join('');
 $('#uppsMini').innerHTML = UPPS.map(u => `<tr><td><b>${esc(u[0])}</b></td><td class="sm">${esc(u[1])}</td></tr>`).join('');
-$('#uppsCards').innerHTML = UPPS.map(u => `<div class="card"><h3>${esc(u[0])}</h3><p class="sm"><b>Prodi:</b> ${esc(u[1])}</p><p class="sm"><b>Keunggulan relevan:</b> ${esc(u[2])}</p><p class="sm"><b>Program usulan:</b> ${esc(u[3])}</p></div>`).join('');
-$('#potT tbody').innerHTML = POT.map(r => `<tr><td><b>${esc(r[0])}</b></td><td>${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join('');
+$('#uppsCards').innerHTML = UPPS.map((u, i) => `<div class="card" id="upps-${i}"><h3>${esc(u[0])}</h3><p class="sm"><b>Prodi:</b> ${esc(u[1])}</p><p class="sm"><b>Keunggulan relevan:</b> ${esc(u[2])}</p><p class="sm"><b>Program usulan:</b> ${esc(u[3])}</p></div>`).join('');
+$('#potT tbody').innerHTML = POT.map((r, i) => `<tr id="pot-${i}"><td><b>${esc(r[0])}</b></td><td>${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join('');
 $('#potS tbody').innerHTML = POT.map(r => `<tr><td><b>${esc(r[0])}</b></td><td>${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join('');
-$('#dosenT tbody').innerHTML = DOSEN.map(d => `<tr><td><b>${esc(d[0])}</b></td><td>${esc(d[1])}</td><td>${d[2]}</td><td>${esc(d[3])}</td></tr>`).join('');
-$('#unitT tbody').innerHTML = UNITS.map(u => `<tr><td><b>${esc(u[0])}</b></td><td>${esc(u[1])}</td><td>${esc(u[2])}</td></tr>`).join('');
+$('#dosenT tbody').innerHTML = DOSEN.map((d, i) => `<tr id="rj-${i}"><td><b>${esc(d[0])}</b></td><td>${esc(d[1])}</td><td>${d[2]}</td><td>${esc(d[3])}</td></tr>`).join('');
+$('#unitT tbody').innerHTML = UNITS.map((u, i) => `<tr id="unit-${i}"><td><b>${esc(u[0])}</b></td><td>${esc(u[1])}</td><td>${esc(u[2])}</td></tr>`).join('');
 const ctyLinks = ids => ids.map(i => `<a href="#c-${i}">${esc(byId[i].name)}</a>`).join(', ');
-$('#progCards').innerHTML = PROG.map((p, i) => `<div class="card cl" style="--c:${CL[p.cl].c}"><h3><span>${esc(CL[p.cl].n)}</span><br>${i+1}. ${esc(p.n)}</h3><p class="sm"><b>UPPS pengusul:</b> ${esc(p.u)}</p><p class="sm"><b>Negara:</b> ${ctyLinks(p.c)}</p><p class="sm"><b>Kode kegiatan:</b> ${esc(p.codes)}</p><p class="sm"><b>Mode:</b> ${esc(p.m)}</p><p class="sm"><b>Unit fasilitator:</b> ${esc(p.f)}</p><p class="sm"><b>Keluaran:</b> ${esc(p.o)}</p></div>`).join('');
+$('#progCards').innerHTML = PROG.map((p, i) => `<div class="card cl" id="prog-${i}" style="--c:${CL[p.cl].c}"><h3><span>${esc(CL[p.cl].n)}</span><br>${i+1}. ${esc(p.n)}</h3><p class="sm"><b>UPPS pengusul:</b> ${esc(p.u)}</p><p class="sm"><b>Negara:</b> ${ctyLinks(p.c)}</p><p class="sm"><b>Kode kegiatan:</b> ${esc(p.codes)}</p><p class="sm"><b>Mode:</b> ${esc(p.m)}</p><p class="sm"><b>Unit fasilitator:</b> ${esc(p.f)}</p><p class="sm"><b>Keluaran:</b> ${esc(p.o)}</p></div>`).join('');
 $('#progMini').innerHTML = PROG.map((p, i) => `<div class="card cl sm" style="--c:${CL[p.cl].c};padding:12px"><b>${i+1}. ${esc(p.n)}</b><br><span class="mut">${ctyLinks(p.c)}</span></div>`).join('');
 
 /* ---------- skor ---------- */
@@ -586,9 +591,11 @@ function score(prodId, cid, mode, act, lang, mou){
   const phys = a.phys || mode === 'fisik';
   let R = c.risk; const warn = [];
   if(phys && c.risk < 3 && act !== 'short' && act !== 'degree'){ R = Math.max(1, c.risk - 1); warn.push('Kegiatan fisik ke ' + c.name + ' tidak disarankan sebelum ada rekomendasi keamanan KBRI Dakar; ubah ke daring.'); }
+  const hybBad = !phys && mode === 'hibrida' && c.risk === 1;
+  if(hybBad) warn.push('Mode hibrida ke ' + c.name + ' belum disarankan selama masa transisi; jalankan daring.');
   const total = K + Mx + D + B + R;
   let cl;
-  if(phys && c.risk < 3 && act !== 'short' && act !== 'degree') cl = 'P4';
+  if((phys && c.risk < 3 && act !== 'short' && act !== 'degree') || hybBad) cl = 'P4';
   else if(total >= 13) cl = phys ? 'P3' : 'P1';
   else if(total >= 10) cl = phys ? 'P3' : 'P2';
   else cl = 'P4';
@@ -598,7 +605,8 @@ function score(prodId, cid, mode, act, lang, mou){
 /* ---------- matriks ---------- */
 $('#matrix thead').innerHTML = `<tr><th>Klaster prodi</th>${C.map(c => `<th><a href="#c-${c.id}">${esc(c.name)}</a></th>`).join('')}</tr>`;
 $('#matrix tbody').innerHTML = PR.map(p => `<tr><td><b>${esc(p.n)}</b></td>${C.map(c => { const s = score(p.id, c.id, 'daring', 'coil', false, false); const bg = s.tier === 'A' ? 'var(--frt)' : s.tier === 'B' ? 'light-dark(#dbe7f6,#1d2f45)' : 'transparent'; return `<td style="background:${bg};text-align:center"><a href="#simulasi" data-sim="${p.id}|${c.id}" title="Skor ${s.total}">${s.tier}<span class="sm mut"> ${s.total}</span></a></td>`; }).join('')}</tr>`).join('');
-$('#matrix').addEventListener('click', e => { const a = e.target.closest('[data-sim]'); if(!a) return; const [p, c] = a.dataset.sim.split('|'); $('#sProdi').value = p; $('#sNeg').value = c; $('#sAct').value = 'coil'; $('#sMode').value = 'daring'; simRun(); });
+function simFrom(p, c){ $('#sProdi').value = p; $('#sNeg').value = c; $('#sAct').value = 'coil'; $('#sMode').value = 'daring'; $('#sLang').checked = false; $('#sMou').checked = false; $('#sW').value = ACT.coil.w; simRun(); }
+$('#matrix').addEventListener('click', e => { const a = e.target.closest('[data-sim]'); if(!a) return; const [p, c] = a.dataset.sim.split('|'); simFrom(p, c); });
 
 /* ---------- klaster ---------- */
 const pairs = [];
@@ -608,12 +616,12 @@ function clusterCards(full){
   return ['P1','P2','P3','P4'].map(k => {
     let items;
     if(k === 'P3') items = physList.map(t => `<li>${esc(t)}</li>`);
-    else items = pairs.filter(x => x.s.cl === k && (k !== 'P4' || x.s.total <= 9)).sort((a, b) => b.s.total - a.s.total).slice(0, full ? 40 : 6).map(x => `<li><a href="#simulasi" data-sim="${x.p.id}|${x.c.id}">${esc(x.p.n)} × ${esc(x.c.name)}</a> <span class="mut">(${x.s.total})</span></li>`);
+    else { const all = pairs.filter(x => x.s.cl === k && (k !== 'P4' || x.s.total <= 9)).sort((a, b) => b.s.total - a.s.total); items = (full ? all : all.slice(0, 6)).map(x => `<li><a href="#simulasi" data-sim="${x.p.id}|${x.c.id}">${esc(x.p.n)} × ${esc(x.c.name)}</a> <span class="mut">(${x.s.total})</span></li>`); if(!full && all.length > 6) items.push(`<li><a href="#prioritas">dan ${all.length - 6} pasangan lainnya</a></li>`); }
     return `<div class="card cl" style="--c:${CL[k].c}"><h3><span>${k}</span><br>${esc(CL[k].n.split('·')[1] || CL[k].n)}</h3><p class="sm">${esc(CL[k].d)}</p><ul class="sm">${items.join('')}</ul></div>`;
   }).join('');
 }
 $('#clusters').innerHTML = clusterCards(true); $('#clusterMini').innerHTML = clusterCards(false);
-[$('#clusters'), $('#clusterMini')].forEach(el => el.addEventListener('click', e => { const a = e.target.closest('[data-sim]'); if(!a) return; const [p, c] = a.dataset.sim.split('|'); $('#sProdi').value = p; $('#sNeg').value = c; $('#sAct').value = 'coil'; $('#sMode').value = 'daring'; simRun(); }));
+[$('#clusters'), $('#clusterMini')].forEach(el => el.addEventListener('click', e => { const a = e.target.closest('[data-sim]'); if(!a) return; const [p, c] = a.dataset.sim.split('|'); simFrom(p, c); }));
 const rName = {3:'Baik', 2:'Sedang', 1:'Transisi'};
 $('#modeTable tbody').innerHTML = C.map(c => { const h = c.risk >= 2, f = c.risk === 3; return `<tr><td><a href="#c-${c.id}">${esc(c.name)}</a></td><td><span class="tag ${c.bloc}">${esc(c.lang)}</span></td><td>${rName[c.risk]}</td><td><span class="mode"><span class="ok">Ya</span></span></td><td><span class="mode"><span class="${h ? 'ok' : 'no2'}">${h ? 'Ya' : 'Tidak'}</span></span></td><td><span class="mode"><span class="${f ? 'ok' : (h ? 'mid' : 'no2')}">${f ? 'Ya, setelah mitra aktif' : (h ? 'Dengan rekomendasi KBRI' : 'Tidak')}</span></span></td><td class="sm">${esc(c.politics)}</td></tr>`; }).join('');
 
@@ -628,12 +636,12 @@ const addM = (ym, k) => { let [y, m] = ym.split('-').map(Number); m += k; while(
 $('#sAct').addEventListener('change', () => { $('#sW').value = ACT[$('#sAct').value].w; if(ACT[$('#sAct').value].phys) $('#sMode').value = 'fisik'; simRun(); });
 let last = null;
 function simRun(){
-  const pid = $('#sProdi').value, cid = $('#sNeg').value, act = $('#sAct').value, mode = $('#sMode').value;
+  const pid = $('#sProdi').value, cid = $('#sNeg').value, act = $('#sAct').value, modeSel = $('#sMode').value, mode = ACT[act].phys ? 'fisik' : modeSel;
   const nU = +$('#sU').value, nP = +$('#sP').value, w = +$('#sW').value, st = $('#sStart').value, lang = $('#sLang').checked, mou = $('#sMou').checked;
   $('#vU').textContent = nU; $('#vP').textContent = nP; $('#vW').textContent = w;
   const p = PR.find(x => x.id === pid), c = byId[cid], a = ACT[act], s = score(pid, cid, mode, act, lang, mou), cl = CL[s.cl];
   const code = CODEMAP[pid + '-' + cid] || 'Usulan baru: susun rencana kegiatan bersama';
-  const months = Math.max(1, Math.round(w / 4.3));
+  const months = Math.max(1, Math.ceil(w / 4.345));
   const done = Math.round((nU + nP) * 0.75);
   const risks = [];
   if(c.bloc !== 'en') risks.push(`Bahasa kerja ${c.lang}: ${lang ? 'materi dwibahasa disiapkan, tetap butuh glosarium teknis' : 'aktifkan materi dwibahasa dan penerjemah'}.`);
@@ -641,9 +649,12 @@ function simRun(){
   if(c.risk < 3) risks.push(`${c.name}: ${c.politics}. Koordinasikan setiap tahap dengan KBRI Dakar.`);
   if(s.phys) risks.push('Kegiatan fisik: visa/ITAS, asuransi, vaksinasi sesuai ketentuan negara tujuan, dan pembekalan KBRI.');
   if(!mou) risks.push('Belum ber-MoU: mulai dengan LoI dan rencana kegiatan nonkredit; pembebasan biaya kuliah OIA berlaku setelah MoU.');
+  if(ACT[act].phys && modeSel !== 'fisik') risks.push('Kegiatan ini selalu berlangsung fisik; mode dihitung sebagai fisik.');
   risks.push(...s.warn);
   const crit = [['K','Kesesuaian agenda',s.K],['M','Mitra teridentifikasi',s.M],['D','Rekam jejak dosen',s.D],['B','Kesiapan bahasa',s.B],['R','Akses dan stabilitas',s.R]];
-  const yr = Number(st.slice(0, 4)); const icos = Number(st.slice(5)) <= 10 ? yr : yr + 1;
+  const ymAdd = (ym, k) => { let [y, m] = ym.split('-').map(Number); m += k; while(m > 12){ m -= 12; y++; } while(m < 1){ m += 12; y--; } return [y, m]; };
+  const [ey, em] = ymAdd(st, months); const icos = em <= 10 ? ey : ey + 1;
+  const fas = ['BK/OIA']; if(a.d === 'penelitian' || a.d === 'pengabdian') fas.push('LPPM'); if(a.d === 'pengajaran') fas.push('LPPD', 'PUSIM'); if(a.d === 'penerimaan') fas.push('BAA'); if(c.bloc !== 'en' || a.d === 'penerimaan') fas.push('Pusat Bahasa dan Budaya');
   $('#simOut').innerHTML = `<div class="score"><b>${s.total}<span class="mut" style="font-size:20px"> / 15</span></b><span class="pill" style="--c:${cl.c}">${esc(cl.n)}</span><span class="tag">Tier ${s.tier}</span></div>
   <p class="sm">${esc(cl.d)}</p>
   <div class="crit">${crit.map(k => `<b>${k[0]}</b><div><div class="sm">${k[1]}</div><div class="bar" style="--c:${cl.c}"><i style="width:${k[2] / 3 * 100}%"></i></div></div><span>${k[2]}/3</span>`).join('')}</div>
@@ -658,16 +669,17 @@ function simRun(){
   <tr><th>Keluaran</th><td>${esc(a.out)}</td></tr>
   <tr><th>IKU</th><td>${a.iku.join(', ')}</td></tr>
   <tr><th>Biaya</th><td>${esc(a.cost)}</td></tr>
-  <tr><th>Fasilitator</th><td>BK/OIA${a.d === 'penelitian' || a.d === 'pengabdian' ? ', LPPM' : ''}${a.d === 'pengajaran' ? ', LPPD, PUSIM' : ''}${c.bloc !== 'en' ? ', Pusat Bahasa dan Budaya' : ''}${a.d === 'penerimaan' ? ', BAA, Pusat Bahasa dan Budaya' : ''}</td></tr>
+  <tr><th>Fasilitator</th><td>${esc(fas.join(', '))}</td></tr>
   </tbody></table>
   <h3>Jadwal</h3>
-  <ol class="steps sm"><li><b>${addM(st, -4)}:</b> penjajakan melalui KBRI Dakar; konfirmasi kalender dan bahasa kerja.</li><li><b>${addM(st, -3)}:</b> LoI atau MoU; MoA kegiatan (penanggung jawab, data, HKI, biaya).</li><li><b>${addM(st, -2)}–${addM(st, -1)}:</b> desain RPS/rencana, penerjemahan, akun platform.</li><li><b>${addM(st, 0)}–${addM(st, months - 1)}:</b> pelaksanaan ${w} pekan, ${esc(mode)}.</li><li><b>${addM(st, months)}:</b> evaluasi LPMU, laporan Lapkerma dan IKU.</li><li><b>November ${icos}:</b> diseminasi di sesi Afrika Barat ICoS.</li></ol>
+  <ol class="steps sm"><li><b>${addM(st, -4)}:</b> penjajakan melalui KBRI Dakar; konfirmasi kalender dan bahasa kerja.</li><li><b>${addM(st, -3)}:</b> LoI atau MoU; MoA kegiatan (penanggung jawab, data, HKI, biaya).</li><li><b>${addM(st, -2)}–${addM(st, -1)}:</b> desain RPS/rencana, penerjemahan, akun platform.</li><li><b>${months > 1 ? addM(st, 0) + '–' + addM(st, months - 1) : addM(st, 0)}:</b> pelaksanaan ${w} pekan, ${esc(mode)}.</li><li><b>${addM(st, months)}:</b> evaluasi LPMU, laporan Lapkerma dan IKU.</li><li><b>November ${icos}:</b> diseminasi di sesi Afrika Barat ICoS.</li></ol>
   <h3>Risiko dan mitigasi</h3><ul class="sm">${risks.map(r => `<li>${esc(r)}</li>`).join('')}</ul>`;
+  $('#simStatus').textContent = `Skor ${s.total} dari 15, ${cl.n}`;
   last = {pid, cid, act, mode, s, text: `Simulasi kerja sama UNMER–${c.name}\nProdi: ${p.n}\nKegiatan: ${a.n} (${mode})\nSkor: ${s.total}/15 (K${s.K} M${s.M} D${s.D} B${s.B} R${s.R}), Tier ${s.tier}\nKlaster: ${cl.n}\nMitra: ${c.partners.map(x => x.name).join('; ')}\nKode: ${code}\nPeserta: ${nU}+${nP}, tuntas ±${done}\nIKU: ${a.iku.join(', ')}\nMulai: ${addM(st, 0)}`};
 }
 $('#simForm').addEventListener('input', simRun); $('#simForm').addEventListener('submit', e => e.preventDefault());
 const KEY = 'unmer-dakar-skenario';
-const load = () => { try { return JSON.parse(localStorage.getItem(KEY) || '[]'); } catch(e){ return []; } };
+const load = () => { try { const v = JSON.parse(localStorage.getItem(KEY) || '[]'); return Array.isArray(v) ? v.filter(x => x && PR.some(p => p.id === x.pid) && byId[x.cid] && ACT[x.act]) : []; } catch(e){ return []; } };
 const store = a => { try { localStorage.setItem(KEY, JSON.stringify(a)); } catch(e){} };
 let saved = load();
 function drawSaved(){ $('#savedT tbody').innerHTML = saved.map((x, i) => `<tr><td>${esc(PR.find(p => p.id === x.pid)?.n)}</td><td>${esc(byId[x.cid]?.name)}</td><td>${esc(ACT[x.act]?.n)}</td><td>${esc(x.mode)}</td><td class="n">${x.total}</td><td>${esc(x.cl)}</td><td><button type="button" data-del="${i}" aria-label="Hapus skenario">Hapus</button></td></tr>`).join(''); $('#savedEmpty').hidden = saved.length > 0; }
@@ -719,29 +731,36 @@ function drawMap(){
     big.setAttribute('viewBox', vb.join(' '));
     big.innerHTML = `<rect x="-2000" y="-2000" width="6000" height="6000" fill="var(--sea)"/><g id="gC">${M.countries.map(c => `<path class="${c.member ? 'cty' : ''}" data-c="${c.id || ''}" d="${c.d}" fill="${cfill(c)}" stroke="#fff" stroke-width=".8" vector-effect="non-scaling-stroke"><title>${esc(c.name)}</title></path>`).join('')}</g><g id="gL">${M.capitals.filter(x => x.c !== 'sn').map(x => `<line x1="${dk.x}" y1="${dk.y}" x2="${x.x}" y2="${x.y}" stroke="#c8102e" stroke-width="1.3" stroke-dasharray="5 4" opacity=".7" vector-effect="non-scaling-stroke"/>`).join('')}</g><g id="gT"></g><g id="gM"></g>`;
     big.addEventListener('click', e => { const m = e.target.closest('.mk'); if(m){ selectLoc(+m.dataset.i); return; } const p = e.target.closest('.cty'); if(p) selectCountry(p.dataset.c); });
-    big.addEventListener('keydown', e => { if(e.key === 'Enter' || e.key === ' '){ const m = e.target.closest('.mk'); if(m){ e.preventDefault(); selectLoc(+m.dataset.i); } } });
+    big.addEventListener('keydown', e => { if(e.key === 'Enter' || e.key === ' '){ const m = e.target.closest('.mk'); if(m){ e.preventDefault(); refocus = +m.dataset.i; selectLoc(+m.dataset.i); } } });
     mapReady = true; drawMarkers(); panelOverview();
   }
   if(pendingZoom){ selectCountry(pendingZoom); pendingZoom = null; }
   if(pendingLoc != null){ const k = pendingLoc; pendingLoc = null; selectLoc(k); }
 }
+let refocus = null;
 function drawMarkers(){
   const k = vb[2] / M.W, g = $('#gM'), t = $('#gT'); if(!g) return;
+  const u = vb[2] / Math.max(big.clientWidth || 800, 200);
+  const act = document.activeElement, fIdx = act && act.classList && act.classList.contains('mk') ? +act.dataset.i : refocus; refocus = null;
   t.innerHTML = M.countries.filter(c => c.member).map(c => { const lp = {sn:[372,392],ci:[655,690],ml:[690,330],gn:[505,560],gm:[230,446],sl:[330,690],gw:[230,520],cv:[64,316]}[c.id]; return k > 0.35 ? `<text x="${lp[0]}" y="${lp[1]}" font-size="${20 * k}" font-weight="700" fill="var(--ink)" text-anchor="middle" style="pointer-events:none" font-family="Plus Jakarta Sans,sans-serif">${esc(c.name)}</text>` : ''; }).join('');
-  g.innerHTML = M.locs.map((l, i) => { if(!layerOn[l.cat]) return ''; if(mapFilter && !mapFilter.has(i) && i !== selL) return ''; if(selC && l.c !== selC && l.cat !== 'kbri') return ''; const col = CAT[l.cat][1], r = (l.cat === 'kbri' ? 9 : 6) * k, sw = 1.6 * k, on = i === selL; const x = l.x, y = l.y; let sh;
+  const vis = M.locs.map((l, i) => [l, i]).filter(([l, i]) => layerOn[l.cat] && !(mapFilter && !mapFilter.has(i) && i !== selL) && !(selC && l.c !== selC && l.cat !== 'kbri'));
+  const th = 18 * u, pos = {}, used = new Set();
+  vis.forEach(([l, i]) => { if(used.has(i)) return; const grp = vis.filter(([m, j]) => !used.has(j) && Math.hypot(m.x - l.x, m.y - l.y) < th); grp.forEach(([, j]) => used.add(j)); if(grp.length === 1){ pos[i] = [l.x, l.y]; return; } const cx = grp.reduce((a, [m]) => a + m.x, 0) / grp.length, cy = grp.reduce((a, [m]) => a + m.y, 0) / grp.length, rad = (grp.length > 5 ? 20 : 15) * u; grp.forEach(([, j], n) => { const ang = -Math.PI / 2 + n * 2 * Math.PI / grp.length; pos[j] = [cx + rad * Math.cos(ang), cy + rad * Math.sin(ang)]; }); });
+  g.innerHTML = vis.map(([l, i]) => { const col = CAT[l.cat][1], r = (l.cat === 'kbri' ? 9 : 6.5) * u, sw = 1.5 * u, on = i === selL; const [x, y] = pos[i], moved = Math.hypot(x - l.x, y - l.y) > 0.5 * u; let sh;
     if(l.cat === 'kbri') sh = `<path d="M${x} ${y - r * 1.3}l${r * .38} ${r * .78} ${r * .86} ${r * .12}-${r * .62} ${r * .6} ${r * .15} ${r * .85}-${r * .77}-${r * .4}-${r * .77} ${r * .4} ${r * .15}-${r * .85}-${r * .62}-${r * .6} ${r * .86}-${r * .12}z" fill="${col}" stroke="#fff" stroke-width="${sw}"/>`;
     else if(l.cat === 'pemerintah') sh = `<rect x="${x - r * .75}" y="${y - r * .75}" width="${r * 1.5}" height="${r * 1.5}" transform="rotate(45 ${x} ${y})" fill="${col}" stroke="#fff" stroke-width="${sw}"/>`;
     else if(l.cat === 'dudi') sh = `<rect x="${x - r * .75}" y="${y - r * .75}" width="${r * 1.5}" height="${r * 1.5}" fill="${col}" stroke="#fff" stroke-width="${sw}"/>`;
     else if(l.cat === 'infra') sh = `<path d="M${x} ${y - r}L${x + r} ${y + r * .8}H${x - r}z" fill="${col}" stroke="#fff" stroke-width="${sw}"/>`;
     else sh = `<circle cx="${x}" cy="${y}" r="${r * .85}" fill="${col}" stroke="#fff" stroke-width="${sw}"/>`;
-    return `<g class="mk" data-i="${i}" tabindex="0" role="button" aria-label="${esc(l.name)}">${on ? `<circle cx="${x}" cy="${y}" r="${r * 2}" fill="none" stroke="#c8102e" stroke-width="${sw * 1.4}"/>` : ''}${sh}<title>${esc(l.name)}</title></g>`; }).join('');
+    return `<g class="mk" data-i="${i}" tabindex="0" role="button" aria-label="${esc(l.name)}">${moved ? `<line x1="${l.x}" y1="${l.y}" x2="${x}" y2="${y}" stroke="${col}" stroke-width="${u}" opacity=".7"/><circle cx="${l.x}" cy="${l.y}" r="${1.6 * u}" fill="${col}"/>` : ''}<circle cx="${x}" cy="${y}" r="${12 * u}" fill="transparent"/>${on ? `<circle cx="${x}" cy="${y}" r="${r * 2}" fill="none" stroke="#c8102e" stroke-width="${sw * 1.4}"/>` : ''}${sh}<title>${esc(l.name)}</title></g>`; }).join('');
+  if(fIdx != null){ const el = g.querySelector(`[data-i="${fIdx}"]`); if(el) el.focus({preventScroll: true}); }
 }
 function animTo(to){
   const from = vb.slice(), t0 = performance.now(), dur = matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 450;
   const step = now => { const t = dur ? Math.min(1, (now - t0) / dur) : 1, e = t < .5 ? 2 * t * t : 1 - (-2 * t + 2) ** 2 / 2; vb = from.map((v, i) => v + (to[i] - v) * e); big.setAttribute('viewBox', vb.join(' ')); if(t < 1) requestAnimationFrame(step); else drawMarkers(); };
   requestAnimationFrame(step);
 }
-const fitBox = (x0, y0, x1, y1, pad) => { let w = Math.max(x1 - x0 + pad * 2, 130), h = Math.max(y1 - y0 + pad * 2, 100); const ar = M.W / M.H; if(w / h > ar) h = w / ar; else w = h * ar; const cx = (x0 + x1) / 2, cy = (y0 + y1) / 2; return [cx - w / 2, cy - h / 2, w, h]; };
+const fitBox = (x0, y0, x1, y1, pad, minW = 130) => { let w = Math.max(x1 - x0 + pad * 2, minW), h = Math.max(y1 - y0 + pad * 2, minW * 0.77); const ar = M.W / M.H; if(w / h > ar) h = w / ar; else w = h * ar; const cx = (x0 + x1) / 2, cy = (y0 + y1) / 2; return [cx - w / 2, cy - h / 2, w, h]; };
 function selectCountry(id){
   const c = M.countries.find(x => x.id === id); if(!c) return; selC = id; selL = null;
   $$('#ctyChips button').forEach(b => b.setAttribute('aria-pressed', b.dataset.c === id ? 'true' : 'false'));
@@ -749,7 +768,7 @@ function selectCountry(id){
 }
 function selectLoc(i){
   const l = M.locs[i]; selL = i; if(l.cat !== 'kbri') selC = l.c;
-  animTo(fitBox(l.x - 6, l.y - 6, l.x + 6, l.y + 6, 4)); drawMarkers(); panelLoc(i);
+  animTo(fitBox(l.x - 6, l.y - 6, l.x + 6, l.y + 6, 4, 60)); drawMarkers(); panelLoc(i);
 }
 function resetMap(){ selC = null; selL = null; mapFilter = null; const mqi = $('#mq'); if(mqi) mqi.value = ''; $$('#ctyChips button').forEach(b => b.setAttribute('aria-pressed', b.dataset.c ? 'false' : 'true')); animTo([0, 0, M.W, M.H]); drawMarkers(); panelOverview(); }
 const osm = l => `https://www.openstreetmap.org/?mlat=${l.lat}&mlon=${l.lon}#map=14/${l.lat}/${l.lon}`;
@@ -780,17 +799,18 @@ async function wikiSummary(l){
   return null;
 }
 const MEDIA = {}; let curPh = null;
-const FAILMSG = '<p class="sm mut">Foto dan ringkasan tidak dapat dimuat di tampilan ini karena koneksi ke Wikimedia dibatasi. Buka aplikasi di <a href="https://pindotutuko-hub.github.io/dakar/#peta">pindotutuko-hub.github.io/dakar</a> atau gunakan tautan rujukan di bawah.</p>';
+const FAILMSG = '<p class="sm mut">Foto dan ringkasan belum dapat dimuat (koneksi ke Wikimedia terbatas atau sedang sibuk). Coba buka titik ini lagi nanti, atau gunakan tautan rujukan di bawah.</p>';
 function phCaption(p){ return `Foto: ${esc(p.artist || 'tanpa keterangan penulis')} · ${esc(p.lic || 'lisensi lihat halaman berkas')} · <a href="${esc(p.page)}">Wikimedia Commons</a>`; }
 function renderPhotos(el, r){
   curPh = r.items;
   el.innerHTML = `<figure class="phm"><a href="${esc(r.items[0].page)}" id="phLink"><img id="phMain" src="${esc(r.items[0].thumb)}" alt="${esc(r.items[0].title)}" loading="lazy"></a><figcaption class="sm mut" id="phCap">${phCaption(r.items[0])}</figcaption></figure>` + (r.items.length > 1 ? `<div class="thumbs">${r.items.map((p, k) => `<button type="button" data-ph="${k}" aria-pressed="${k === 0}" aria-label="Foto ${k + 1}"><img src="${esc(p.thumb)}" alt=""></button>`).join('')}</div>` : '') + `<p class="sm mut">${r.mode === 'nama' ? 'Foto dicari otomatis berdasarkan nama tempat; periksa kesesuaiannya.' : 'Foto diambil dari sekitar koordinat (radius 10 km); bisa jadi bukan lokasi persis.'}</p>`;
 }
-function guardImgs(el){ el.querySelectorAll('img').forEach(img => img.addEventListener('error', () => { const fig = img.closest('figure'); if(img.id === 'phMain' && fig){ const a = fig.querySelector('a'); if(a) a.outerHTML = `<p class="sm"><a href="${esc(a.href)}">Buka foto di Wikimedia Commons</a> (gambar tidak dapat ditampilkan di tampilan ini)</p>`; } else { const btn = img.closest('button'); (btn || img).remove(); } }, {once: true})); }
+function guardImgs(el){ el.querySelectorAll('img').forEach(img => img.addEventListener('error', () => { if(img.id === 'phMain'){ img.hidden = true; if(!$('#phNote')){ const n = document.createElement('p'); n.id = 'phNote'; n.className = 'sm'; n.innerHTML = 'Gambar belum dapat ditampilkan; <a href="' + esc($('#phLink').href) + '">buka foto di Wikimedia Commons</a>.'; $('#phLink').after(n); } } else { const btn = img.closest('button'); (btn || img).remove(); } })); }
 function loadLocMedia(i){
   const l = M.locs[i];
   if(!MEDIA[i]) MEDIA[i] = Promise.allSettled([commonsPhotos(l), wikiSummary(l)]);
   MEDIA[i].then(([ph, wk]) => {
+    if(ph.status === 'rejected' && wk.status === 'rejected') delete MEDIA[i];
     if(selL !== i) return;
     const pe = $('#locPhoto'), we = $('#locWiki'); if(!pe || !we) return;
     if(ph.status === 'fulfilled' && ph.value.items.length){ renderPhotos(pe, ph.value); guardImgs(pe); }
@@ -820,7 +840,7 @@ function mapSearch(q){
 }
 $('#mq').addEventListener('input', e => { if(!mapReady) drawMap(); mapSearch(e.target.value); });
 $('#mq').addEventListener('keydown', e => { if(e.key === 'Enter'){ e.preventDefault(); const r = mapSearch(e.target.value); if(r.length) selectLoc(r[0][1]); } });
-$('#mapPanel').addEventListener('click', e => { const t = e.target.closest('button,a'); if(!t) return; if(t.dataset.pc) selectCountry(t.dataset.pc); if(t.dataset.li) selectLoc(+t.dataset.li); if(t.hasAttribute('data-reset')) resetMap(); if(t.dataset.back) selectCountry(t.dataset.back); if(t.dataset.simc2){ $('#sNeg').value = t.dataset.simc2; simRun(); } if(t.dataset.ph != null && curPh){ const p = curPh[+t.dataset.ph]; $('#phMain').src = p.thumb; $('#phMain').alt = p.title; $('#phLink').href = p.page; $('#phCap').innerHTML = phCaption(p); $$('.thumbs button').forEach(x => x.setAttribute('aria-pressed', x === t ? 'true' : 'false')); } });
+$('#mapPanel').addEventListener('click', e => { const t = e.target.closest('button,a'); if(!t) return; if(t.dataset.pc) selectCountry(t.dataset.pc); if(t.dataset.li) selectLoc(+t.dataset.li); if(t.hasAttribute('data-reset')) resetMap(); if(t.dataset.back) selectCountry(t.dataset.back); if(t.dataset.simc2){ $('#sNeg').value = t.dataset.simc2; simRun(); } if(t.dataset.ph != null && curPh && $('#phMain')){ const p = curPh[+t.dataset.ph]; const nt = $('#phNote'); if(nt) nt.remove(); $('#phMain').hidden = false; $('#phMain').src = p.thumb; $('#phMain').alt = p.title; $('#phLink').href = p.page; $('#phCap').innerHTML = phCaption(p); $$('.thumbs button').forEach(x => x.setAttribute('aria-pressed', x === t ? 'true' : 'false')); } });
 
 /* ---------- ilustrasi ---------- */
 (function(){
@@ -858,11 +878,11 @@ function buildIdx(){
   CT.forEach(r => IDX.push({t: r[0] + ' · ' + r[1], k: 'Pengajaran kolaboratif', s: r.slice(2).join(' ') + ' ' + byId[r[7]].name, go: () => nav('#' + r[0].toLowerCase())}));
   RR.forEach(r => IDX.push({t: r[0] + ' · ' + r[1], k: 'Riset bersama', s: r[2], go: () => nav('#s12')}));
   PP.forEach(r => IDX.push({t: r[0] + ' · ' + r[1], k: 'Pengabdian', s: r[2], go: () => nav('#s12')}));
-  PROG.forEach(p => IDX.push({t: p.n, k: 'Program usulan', s: [p.u, p.codes, p.m, p.f, p.o, p.c.map(x => byId[x].name).join(' ')].join(' '), go: () => nav('#program')}));
-  UPPS.forEach(u => IDX.push({t: u[0], k: 'UPPS', s: u.slice(1).join(' '), go: () => nav('#unmer')}));
-  DOSEN.forEach(d => IDX.push({t: d[0], k: 'Rekam jejak prodi', s: d[1] + ' ' + stripHtml(d[2]) + ' ' + d[3], go: () => nav('#unmer')}));
-  POT.forEach(r => IDX.push({t: r[0], k: 'Potensi per prodi', s: r[1] + ' ' + r[2], go: () => nav('#unmer')}));
-  UNITS.forEach(u => IDX.push({t: u[0], k: 'Unit kerja', s: u[1] + ' ' + u[2], go: () => nav('#unmer')}));
+  PROG.forEach((p, i) => IDX.push({t: p.n, k: 'Program usulan', s: [p.u, p.codes, p.m, p.f, p.o, p.c.map(x => byId[x].name).join(' ')].join(' '), go: () => nav('#prog-' + i)}));
+  UPPS.forEach((u, i) => IDX.push({t: u[0], k: 'UPPS', s: u.slice(1).join(' '), go: () => nav('#upps-' + i)}));
+  DOSEN.forEach((d, i) => IDX.push({t: d[0], k: 'Rekam jejak prodi', s: d[1] + ' ' + stripHtml(d[2]) + ' ' + d[3], go: () => nav('#rj-' + i)}));
+  POT.forEach((r, i) => IDX.push({t: r[0], k: 'Potensi per prodi', s: r[1] + ' ' + r[2], go: () => nav('#pot-' + i)}));
+  UNITS.forEach((u, i) => IDX.push({t: u[0], k: 'Unit kerja', s: u[1] + ' ' + u[2], go: () => nav('#unit-' + i)}));
   PR.forEach(p => IDX.push({t: p.n, k: 'Simulasi prodi', s: p.u, go: () => { $('#sProdi').value = p.id; simRun(); nav('#simulasi'); }}));
   slides.forEach(sl => IDX.push({t: sl.dataset.t, k: 'Slide presentasi', s: sl.textContent, go: () => nav('#' + sl.id)}));
   IDX.forEach(x => { x.nt = norm(x.t); x.ns = norm(x.s); });
@@ -874,14 +894,14 @@ function gSearch(q){
 }
 const gq = $('#gq'), gres = $('#gres');
 function gRender(){ gHits = gSearch(gq.value); if(!gq.value.trim()){ gres.hidden = true; return; } gres.hidden = false; gres.innerHTML = gHits.length ? gHits.map((x, i) => `<button type="button" data-gi="${i}">${esc(x.t)}<small>${esc(x.k)}</small></button>`).join('') : '<p class="sm mut" style="padding:8px 10px;margin:0">Tidak ada hasil. Coba kata lain.</p>'; }
-gq.addEventListener('input', gRender);
+gq.addEventListener('input', gRender); gq.addEventListener('focus', () => { if(gq.value.trim()) gRender(); });
 gq.addEventListener('keydown', e => { if(e.key === 'Enter'){ e.preventDefault(); if(gHits[0]){ gres.hidden = true; gHits[0].go(); } } if(e.key === 'Escape'){ gres.hidden = true; } if(e.key === 'ArrowDown'){ const b = gres.querySelector('button'); if(b){ e.preventDefault(); b.focus(); } } });
 gres.addEventListener('click', e => { const b = e.target.closest('[data-gi]'); if(!b) return; gres.hidden = true; gHits[+b.dataset.gi].go(); });
 gres.addEventListener('keydown', e => { const bs = [...gres.querySelectorAll('button')], k = bs.indexOf(document.activeElement); if(e.key === 'ArrowDown' && k < bs.length - 1){ e.preventDefault(); bs[k + 1].focus(); } if(e.key === 'ArrowUp'){ e.preventDefault(); (k > 0 ? bs[k - 1] : gq).focus(); } if(e.key === 'Escape'){ gres.hidden = true; gq.focus(); } });
 document.addEventListener('click', e => { if(!e.target.closest('.gs')) gres.hidden = true; });
 
 route();
-if(!location.hash) $('#slideNo').textContent = `1 / ${slides.length}`;
+$('#slideNo').textContent = `${cur + 1} / ${slides.length}`;
 }
 </script>
 </body>
