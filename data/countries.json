@@ -1,0 +1,190 @@
+[
+  {
+    "id": "sn", "iso": "686", "name": "Senegal", "capital": "Dakar", "lang": "Prancis", "bloc": "fr",
+    "pop": 18.93, "gdp": 37.08, "gdppc": 1934, "growth": 6.7, "hdi": 0.543, "mys": 3.3, "ger": "15,3% (2024)",
+    "politics": "Presiden Bassirou Diomaye Faye",
+    "agenda": "Sénégal 2050: transformasi ekonomi dan penguatan modal manusia",
+    "fields": "Teknik perkotaan, drainase, pembelajaran digital",
+    "products": [
+      {"name": "Minyak bumi dan emas", "fact": "Minyak bumi (17,8%) dan emas (16,3%) memimpin ekspor 2023 menurut data Comtrade.", "src": "https://www.mauritiustrade.mu/en/market-intelligence/explore-markets/senegal/economic-and-political-outline", "srcLabel": "Mauritius Trade Easy (Comtrade)"},
+      {"name": "Asam fosfat", "fact": "Asam fosfat menyumbang 13,2% ekspor 2023; tambang fosfat Taïba berada dekat Tivaouane.", "src": "https://www.britannica.com/place/Senegal/Economy", "srcLabel": "Britannica"},
+      {"name": "Perikanan", "fact": "Ikan beku (4,8%) dan moluska (3,8%) termasuk lima ekspor teratas 2023.", "src": "https://www.mauritiustrade.mu/en/market-intelligence/explore-markets/senegal/economic-and-political-outline", "srcLabel": "Mauritius Trade Easy (Comtrade)"},
+      {"name": "Minyak Sangomar", "fact": "Produksi lapangan Sangomar pada 2024 melampaui target awal (16,9 juta barel).", "src": "https://www.coface.com/news-economy-and-insights/business-risk-dashboard/country-risk-files/senegal", "srcLabel": "Coface"}
+    ],
+    "partners": [
+      {"name": "Université Cheikh Anta Diop (UCAD)", "url": "https://anaqsup.sn/acreditations/"},
+      {"name": "École Supérieure Polytechnique (ESP)", "url": "https://esp.sn/"},
+      {"name": "Université numérique Cheikh Hamidou Kane (UN-CHK)", "url": "https://www.unchk.sn/"}
+    ],
+    "qa": {"name": "ANAQ-Sup", "url": "https://anaqsup.sn/acreditations/"},
+    "students": "96.652 lulusan baccalauréat 2026",
+    "studentsSrc": "https://mesrisenegal.sn/uploads/files/2026/11/resultats-du-baccalaureat-2026-v29102026-69f3a47a.pdf#page=31",
+    "issue": "Banjir berulang di pinggiran Dakar (Pikine, Guédiawaye); PROGEP 1–2 melindungi 2.400 ha dan sekitar 420.000 warga.",
+    "issueSrc": "https://www.gfdrr.org/en/gfdrr20-senegal",
+    "kbri": "Studio drainase perkotaan Dakar–Malang (Teknik Sipil × UCAD/ESP)",
+    "risk": 3
+  },
+  {
+    "id": "ci", "iso": "384", "name": "Pantai Gading", "capital": "Yamoussoukro (pusat ekonomi Abidjan)", "lang": "Prancis", "bloc": "fr",
+    "pop": 32.71, "gdp": 99.90, "gdppc": 3037, "growth": 6.5, "hdi": 0.590, "mys": 4.9, "ger": "12,3% (2024)",
+    "politics": "Presiden Alassane Ouattara",
+    "agenda": "PND 2026–2030: transformasi ekonomi dan industrialisasi",
+    "fields": "Manajemen industri, bisnis digital, sistem informasi",
+    "products": [
+      {"name": "Kakao", "fact": "Produsen dan eksportir kakao terbesar dunia, sekitar 30% produksi global.", "src": "https://www.mauritiustrade.mu/en/market-intelligence/explore-markets/ivory-coast/economic-and-political-outline", "srcLabel": "Mauritius Trade Easy"},
+      {"name": "Mete, sawit, kopi", "fact": "Termasuk tiga besar produsen dan eksportir mete, serta pengekspor utama minyak sawit dan kopi.", "src": "https://www.mauritiustrade.mu/en/market-intelligence/explore-markets/ivory-coast/economic-and-political-outline", "srcLabel": "Mauritius Trade Easy"},
+      {"name": "Pertumbuhan ekonomi", "fact": "Rata-rata pertumbuhan riil 6,5% pada 2021–2023 dan 6,3% pada 2024.", "src": "https://www.worldbank.org/cotedivoire", "srcLabel": "Bank Dunia"}
+    ],
+    "partners": [
+      {"name": "Université Virtuelle de Côte d’Ivoire (UVCI)", "url": "https://bac.mesrs-ci.net/offres/formations/uvci"},
+      {"name": "INP-HB Yamoussoukro", "url": "https://inphb.edu.ci/nos-ecoles/"},
+      {"name": "Université Félix Houphouët-Boigny (UFHB)", "url": "https://inscription.mesrs-ci.net/"}
+    ],
+    "qa": {"name": "MESRS", "url": "https://inscription.mesrs-ci.net/"},
+    "students": "±323 ribu mahasiswa (2023/24)",
+    "studentsSrc": "https://linfoexpress.com/cote-divoire-enseignement-superieur-voici-les-donnees-statistiques-2023-2024/",
+    "issue": "Lebih dari 26% wilayah Distrik Abidjan berisiko longsor dan banjir; proyek drainase berjalan di Yopougon dan cekungan Gourou.",
+    "issueSrc": "https://www.gfdrr.org/en/feature-story/informing-urban-resilience-planning-cote-divoire",
+    "kbri": "Prototipe dasbor persediaan UMKM (Sistem Informasi × UVCI)",
+    "risk": 3
+  },
+  {
+    "id": "ml", "iso": "466", "name": "Mali", "capital": "Bamako", "lang": "Prancis", "bloc": "fr",
+    "pop": 25.20, "gdp": 31.23, "gdppc": 1238, "growth": 4.9, "hdi": 0.427, "mys": 1.6, "ger": "5,1% (2015)",
+    "politics": "Pemerintahan transisi Assimi Goïta; anggota AES",
+    "agenda": "Air, energi, dan ketahanan pangan Sahel",
+    "fields": "Teknik sipil, sistem air, energi surya",
+    "products": [
+      {"name": "Emas", "fact": "Emas mewakili sekitar 80% ekspor pada 2023.", "src": "https://www.trade.gov/country-commercial-guides/mali-market-overview", "srcLabel": "trade.gov"},
+      {"name": "Kapas", "fact": "Kapas sekitar 7% ekspor 2023 dan menghidupi lebih dari empat juta penduduk.", "src": "https://www.trade.gov/country-commercial-guides/mali-market-overview", "srcLabel": "trade.gov"},
+      {"name": "Litium", "fact": "Litium mulai tampil sebagai komoditas ekspor utama di samping emas.", "src": "https://www.worldbank.org/ext/en/country/mali", "srcLabel": "Bank Dunia"}
+    ],
+    "partners": [
+      {"name": "USTTB Bamako", "url": "https://usttb.edu.ml/"},
+      {"name": "École Nationale d’Ingénieurs (ENI-ABT)", "url": "https://www.enseignementsuperieur.gouv.ml/enseignement-superieur/"},
+      {"name": "Université de Ségou", "url": "https://www.enseignementsuperieur.gouv.ml/enseignement-superieur/"}
+    ],
+    "qa": {"name": "Kementerian Pendidikan Tinggi Mali", "url": "https://www.enseignementsuperieur.gouv.ml/enseignement-superieur/"},
+    "students": "140.375 mahasiswa PTN (2022/23)",
+    "studentsSrc": "https://dg-enseignementsup.ml/wp-content/uploads/2019/02/Bulletin-statistique-de-lenseignement-superieur-annee-universitaire-2022-2023.pdf",
+    "issue": "Banjir 2024 membuat pemerintah menetapkan bencana nasional (23 Agustus 2024); 44.307 warga Bamako terdampak.",
+    "issueSrc": "https://reliefweb.int/report/mali/unicef-mali-seasonal-floods-flash-update-no-3-03-20-october-2024",
+    "kbri": "Studio daring sistem air komunitas dan pompa surya (Teknik Sipil/Elektro × ENI-ABT)",
+    "risk": 1
+  },
+  {
+    "id": "gn", "iso": "324", "name": "Guinea", "capital": "Conakry", "lang": "Prancis", "bloc": "fr",
+    "pop": 15.10, "gdp": 42.27, "gdppc": 2675, "growth": 6.9, "hdi": 0.513, "mys": 2.8, "ger": "10,9% (2014)",
+    "politics": "Presiden Mamadi Doumbouya",
+    "agenda": "Simandou 2040: tambang, infrastruktur, dan tenaga kerja",
+    "fields": "Manajemen proyek, logistik, data",
+    "products": [
+      {"name": "Bauksit", "fact": "Produsen bauksit terbesar dunia pada 2024, sekitar 33,2% produksi global.", "src": "https://www.usgs.gov/centers/national-minerals-information-center/guinea", "srcLabel": "USGS"},
+      {"name": "Bijih besi Simandou", "fact": "Deposit bijih besi Simandou termasuk yang terbesar dan belum tergarap; ekspor diperkirakan mulai 2026.", "src": "https://documents1.worldbank.org/curated/en/099810506252610358/pdf/SECBOS-23eb152e-910f-43e2-8ab7-89ab0ac9dc7c.pdf", "srcLabel": "Bank Dunia"},
+      {"name": "Pertambangan", "fact": "Industri tambang, didominasi bauksit dan emas, mencakup sekitar 90% ekspor.", "src": "https://documents1.worldbank.org/curated/en/099810506252610358/pdf/SECBOS-23eb152e-910f-43e2-8ab7-89ab0ac9dc7c.pdf", "srcLabel": "Bank Dunia"}
+    ],
+    "partners": [
+      {"name": "Université Gamal Abdel Nasser de Conakry (UGANC)", "url": "https://plagecc.mesrs.gov.gn/institutions-ies.php"},
+      {"name": "Institut Supérieur des Mines et de la Géologie de Boké", "url": "https://plagecc.mesrs.gov.gn/institutions-ies.php"}
+    ],
+    "qa": {"name": "ANAQ Guinea", "url": "https://anaq-edu.org/"},
+    "students": "64.735 mahasiswa (2022/23)",
+    "studentsSrc": "https://www.stat-guinee.org/images/Documents/Publications/SSN/mesrs/Annuaire_statistique_2022_2023_MESRSI.pdf#page=62",
+    "issue": "Kebutuhan tenaga terampil untuk pengadaan, logistik, dan infrastruktur di sekitar Simandou.",
+    "issueSrc": "https://www.simandou2040.gn/",
+    "kbri": "Studi kasus pengadaan dan pengendalian proyek (Teknik Sipil dan FEB × UGANC)",
+    "risk": 2
+  },
+  {
+    "id": "gm", "iso": "270", "name": "Gambia", "capital": "Banjul", "lang": "Inggris", "bloc": "en",
+    "pop": 2.82, "gdp": 2.78, "gdppc": 974, "growth": 5.7, "hdi": 0.543, "mys": 5.3, "ger": "13,5% (2024)",
+    "politics": "Adama Barrow terpilih kembali pada 5 Desember 2026",
+    "agenda": "Yiriwaa 2023–2027: pemulihan dan diversifikasi ekonomi",
+    "fields": "Perhotelan, usaha wisata lokal, administrasi publik",
+    "products": [
+      {"name": "Pariwisata dan konstruksi", "fact": "Pertumbuhan 5,3% pada 2024 didorong industri dan jasa, dengan pariwisata serta konstruksi sebagai penggerak.", "src": "https://worldbank.org/en/country/gambia/overview", "srcLabel": "Bank Dunia"},
+      {"name": "Kacang tanah", "fact": "Ekonomi Gambia secara historis bertumpu pada ekspor kacang tanah dan perdagangan reekspor.", "src": "https://www.globalsecurity.org/military/world/africa/gm-economy.htm", "srcLabel": "GlobalSecurity"},
+      {"name": "Remitansi", "fact": "Remitansi setara 32,1% PDB pada 2023 (data Bank Dunia).", "src": "https://tradeportal.accio.gencat.cat/ca/mercats-potencials/gambia/economia?clear_s=y", "srcLabel": "ACCIÓ (data Bank Dunia)"}
+    ],
+    "partners": [
+      {"name": "University of The Gambia (UTG), School of Business and Public Administration", "url": "https://www.utg.edu.gm/schools-faculties/business-and-public-administration/"},
+      {"name": "USET (penjajakan teknik dan vokasi)", "url": "https://naqaa.gm/accredited-institutions/"}
+    ],
+    "qa": {"name": "NAQAA", "url": "https://naqaa.gm/accredited-institutions/"},
+    "students": "APK pendidikan tinggi 13,5% (2024)",
+    "studentsSrc": "https://data.worldbank.org/indicator/SE.TER.ENRR?locations=GM",
+    "issue": "Sidang Komisi Bersama ke-2 Indonesia–Gambia (Juni–Juli 2026) menekankan ketahanan pangan, perdagangan, dan SDM.",
+    "issueSrc": "https://www.metrotvnews.com/read/NG9Czpal-indonesia-bantu-peningkatan-kapasitas-sdm-diplomat-gambia",
+    "kbri": "Kelas perhotelan dan wisata komunitas (Kepariwisataan × UTG)",
+    "risk": 3
+  },
+  {
+    "id": "sl", "iso": "694", "name": "Sierra Leone", "capital": "Freetown", "lang": "Inggris", "bloc": "en",
+    "pop": 8.82, "gdp": 7.71, "gdppc": 874, "growth": 4.8, "hdi": 0.503, "mys": 3.6, "ger": "2,0% (2002)",
+    "politics": "Presiden Julius Maada Bio",
+    "agenda": "Feed Salone dan rencana 2024–2030: pangan dan modal manusia",
+    "fields": "Usaha pangan, layanan publik, agroteknologi",
+    "products": [
+      {"name": "Mineral", "fact": "Pertambangan menyumbang lebih dari 70% pendapatan ekspor (bijih besi, rutil, berlian, bauksit, emas).", "src": "https://www.trade.gov/country-commercial-guides/sierra-leone-market-opportunities-1", "srcLabel": "trade.gov"},
+      {"name": "Beras dan pangan", "fact": "Sierra Leone mengimpor 361.000 ton beras senilai US$160 juta pada 2024, sehingga swasembada pangan menjadi prioritas.", "src": "https://www.trade.gov/country-commercial-guides/sierra-leone-agriculture-sector", "srcLabel": "trade.gov"},
+      {"name": "Kakao, kopi, sawit", "fact": "Tanaman utama petani kecil meliputi padi, singkong, kakao, kopi, dan sawit.", "src": "https://www.trade.gov/country-commercial-guides/sierra-leone-market-opportunities-1", "srcLabel": "trade.gov"}
+    ],
+    "partners": [
+      {"name": "University of Sierra Leone (USL) melalui IPAM", "url": "https://whed.net/detail_institution.php?KDo2MF0sQ2BULiNAYApgCg=%3D"},
+      {"name": "Njala University", "url": "https://njala.edu.sl/about/who-we-are/who-we-are"}
+    ],
+    "qa": {"name": "Tertiary Education Commission", "url": "https://www.mbsse.gov.sl/wp-content/uploads/2022/09/Sierra-Leone-Education-Sector-Plan-2022-2026_FINAL-v3rev1.pdf"},
+    "students": "101.645 peserta pendidikan tersier negeri (2022/23)",
+    "studentsSrc": "https://meetings.imf.org/en/-/media/files/publications/cr/2024/english/1sleea2024003-print-pdf.pdf#page=74",
+    "issue": "Longsor dan banjir Regent, Freetown (14 Agustus 2017): 1.141 jiwa meninggal atau hilang; drainase tersumbat dan permukiman di bantaran memperparah dampak.",
+    "issueSrc": "https://www.gfdrr.org/en/node/8644",
+    "kbri": "Studi layanan publik bagi wirausaha muda (Administrasi Publik dan FEB × USL/IPAM)",
+    "risk": 3
+  },
+  {
+    "id": "gw", "iso": "624", "name": "Guinea-Bissau", "capital": "Bissau", "lang": "Portugis", "bloc": "pt",
+    "pop": 2.25, "gdp": 2.66, "gdppc": 1315, "growth": 5.8, "hdi": 0.526, "mys": 3.7, "ger": "2,6% (2006)",
+    "politics": "Transisi di bawah Horta Inta-a; pemilu dijadwalkan November 2028",
+    "agenda": "Diversifikasi dari mete ke perikanan",
+    "fields": "UMKM, pembukuan, rantai nilai pesisir",
+    "products": [
+      {"name": "Mete", "fact": "Mete mentah menyumbang lebih dari 90% ekspor dan sekitar seperempat PDB.", "src": "https://blogs.worldbank.org/en/opendata/from-farm-to-market--the-data-behind-guinea-bissau-s-us-30-milli", "srcLabel": "Bank Dunia"},
+      {"name": "Pertumbuhan dari panen", "fact": "PDB tumbuh 5,8% pada 2025, didorong kampanye mete yang kuat.", "src": "https://www.worldbank.org/en/news/feature/2026/06/24/guinea-bissau-2026-economic-update-pathways-for-unlocking-productivity-led-private-sector-growth", "srcLabel": "Bank Dunia"},
+      {"name": "Perikanan", "fact": "Perikanan menjadi arah diversifikasi ekonomi setelah mete.", "src": "https://www.worldbank.org/en/country/guineabissau/overview", "srcLabel": "Bank Dunia"}
+    ],
+    "partners": [
+      {"name": "Universidade Lusófona da Guiné-Bissau", "url": "https://ulusofona.gw/cursos/"},
+      {"name": "Universidade Amílcar Cabral", "url": "https://quanef-gb.com/institutes/search?type_id=3"}
+    ],
+    "qa": {"name": "Direktori kualifikasi Guinea-Bissau", "url": "https://quanef-gb.com/institutes/search?type_id=3"},
+    "students": "±17.000 mahasiswa (perkiraan 2022)",
+    "studentsSrc": "https://estudo-ares.cplp.org/sites/default/files/Relatorio_Fase%201_Guin%C3%A9-Bissau_0.pdf",
+    "issue": "Sektor swasta formal kecil dan didominasi usaha mikro serta kecil; manufaktur marginal.",
+    "issueSrc": "https://www.worldbank.org/en/news/feature/2026/06/24/guinea-bissau-2026-economic-update-pathways-for-unlocking-productivity-led-private-sector-growth",
+    "kbri": "Klinik pembukuan dan pemasaran UMKM mete atau pesisir (Manajemen × Lusófona)",
+    "risk": 1
+  },
+  {
+    "id": "cv", "iso": "132", "name": "Cabo Verde", "capital": "Praia", "lang": "Portugis", "bloc": "pt",
+    "pop": 0.53, "gdp": 3.06, "gdppc": 5961, "growth": 6.3, "hdi": 0.703, "mys": 6.2, "ger": "24,3% (2018)",
+    "politics": "José Maria Neves terpilih kembali pada November 2026",
+    "agenda": "Pariwisata dan ekonomi biru",
+    "fields": "Destinasi pulau, kawasan tepi air, ekonomi biru",
+    "products": [
+      {"name": "Pariwisata", "fact": "PDB riil tumbuh 6,3% pada 2025, didorong rekor kedatangan wisatawan.", "src": "https://www.worldbank.org/en/country/caboverde/publication/cabo-verde-2026-economic-update-inter-island-connectivity-for-inclusive-growth", "srcLabel": "Bank Dunia"},
+      {"name": "Belanja wisatawan", "fact": "Belanja wisatawan internasional mencapai hampir 29% PDB pada 2019.", "src": "https://dgff2021.unctad.org/wp-content/uploads/pdf/Dgff2021_Cp_132.pdf", "srcLabel": "UNCTAD (data UNWTO)"},
+      {"name": "Ikan tuna dan makerel", "fact": "Tuna dan makerel termasuk ekspor utama 2023.", "src": "https://www.gfmag.com/global-data/country-data/cabo-verde-gdp-country-report", "srcLabel": "Global Finance"}
+    ],
+    "partners": [
+      {"name": "Universidade de Cabo Verde (Uni-CV)", "url": "https://unicv.edu.cv/pt/ensino/licenciatura"},
+      {"name": "Universidade Técnica do Atlântico (Mindelo)", "url": "https://www.ares.cv/instituicoes-de-ensino-superior-acreditadas.html"}
+    ],
+    "qa": {"name": "ARES", "url": "https://www.ares.cv/instituicoes-de-ensino-superior-acreditadas.html"},
+    "students": "10.668 mahasiswa (2025/26)",
+    "studentsSrc": "https://www.ares.cv/informacoes/estat%C3%ADsticas-estudantes-do-ensino-superior/",
+    "issue": "Konektivitas antarpulau membatasi pemerataan manfaat pertumbuhan pariwisata.",
+    "issueSrc": "https://www.worldbank.org/en/news/press-release/2026/07/14/cabo-verde-economic-update-2026-connecting-islands-unlocking-potential",
+    "kbri": "Proyek pengelolaan destinasi pulau (Kepariwisataan × Uni-CV)",
+    "risk": 3
+  }
+]
