@@ -19,7 +19,7 @@
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{line-height:1.12;text-wrap:balance;margin:0 0 .5em}h2{font-size:clamp(24px,3vw,34px)}h3{font-size:19px}
 a{color:light-dark(#0b5c8a,#7cc4ef)}p{margin:.4em 0 .9em;max-width:72ch}
-.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}.band{padding:clamp(24px,4vw,56px) 0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}.band{padding-top:clamp(24px,4vw,56px);padding-bottom:clamp(24px,4vw,56px)}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
 .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
 table{border-collapse:collapse;width:100%;font-size:14.5px}th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{font-weight:700;background:light-dark(#eef4f1,#1a2925)}td.n,th.n{text-align:right;white-space:nowrap}
@@ -44,7 +44,7 @@ button.pri{background:var(--band);color:#fff;border-color:var(--band)}
 .gs{position:relative;flex:1 1 100%;margin:0 0 8px}.gs input{min-height:38px}.gs input{width:100%;min-height:40px;border-radius:10px;border:1px solid #ffffff55;background:#ffffff1a;color:#fff;padding:0 12px}.gs input::placeholder{color:#d7ebe5}
 .gres{position:absolute;right:0;top:calc(100% + 6px);width:min(560px,92vw);max-height:70vh;overflow:auto;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 32px #0003;padding:6px;z-index:40}
 .gres button{display:block;width:100%;text-align:left;border:0;background:none;min-height:auto;padding:8px 10px;border-radius:8px}.gres button:hover,.gres button:focus-visible{background:light-dark(#eef4f1,#1a2925)}.gres small{display:block;color:var(--mut);font-size:12.5px}
-@media(min-width:900px){.nav{flex-wrap:wrap;overflow:visible}.nav a{padding:8px 8px;font-size:13.5px}}
+@media(min-width:900px){.nav{flex-wrap:wrap;overflow:visible}.nav a{padding:8px 7px;font-size:13.5px}}
 html{scroll-padding-top:calc(var(--hh,80px) + 12px)}.view,.slide{scroll-margin-top:100vh}
 .flash{outline:3px solid var(--gold);outline-offset:2px;transition:outline-color .3s}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
@@ -52,7 +52,7 @@ html{scroll-padding-top:calc(var(--hh,80px) + 12px)}.view,.slide{scroll-margin-t
 <header class="top"><div class="wrap">
 <div class="brand">UNMER <span>×</span> KBRI Dakar</div>
 <nav class="nav" aria-label="Bagian portal">
-<a href="#beranda">Beranda</a><a href="#presentasi">Presentasi</a><a href="#peta">Peta interaktif</a><a href="#prioritas">Klaster prioritas</a><a href="#simulasi">Simulasi</a><a href="#unmer">UPPS dan prodi</a><a href="#program">Program usulan</a><a href="#negara">Profil negara</a><a href="#sumber">Sumber</a>
+<a href="#beranda">Beranda</a><a href="#presentasi">Presentasi</a><a href="#naskah">Naskah</a><a href="#peta">Peta interaktif</a><a href="#prioritas">Klaster prioritas</a><a href="#simulasi">Simulasi</a><a href="#unmer">UPPS dan prodi</a><a href="#program">Program usulan</a><a href="#negara">Profil negara</a><a href="#sumber">Sumber</a>
 </nav>
 <div class="gs" role="search"><input type="search" id="gq" placeholder="Cari negara, kampus, geotag, kode, prodi…" aria-label="Cari di seluruh portal" autocomplete="off"><div id="gres" class="gres" hidden></div></div>
 </div></header>
@@ -87,10 +87,10 @@ html{scroll-padding-top:calc(var(--hh,80px) + 12px)}.view,.slide{scroll-margin-t
 <a href="#program"><b>Program usulan</b><span>Sepuluh program unggulan 2027–2029</span></a>
 <a href="#negara"><b>Profil negara</b><span>Produk unggulan, mitra, masalah kota</span></a>
 <a href="#sumber"><b>Sumber</b><span>Semua tautan rujukan</span></a>
-<a href="Naskah_Akademik_Kerja_Sama_UNMER_Malang_KBRI_Dakar.pdf" download><b>Unduh naskah akademik (PDF)</b><span>Buku A4, 46 halaman</span></a>
-<a href="https://github.com/pindotutuko-hub/dakar/raw/main/Paparan_Kerja_Sama_UNMER_Malang_KBRI_Dakar.pptx"><b>Unduh paparan (PPTX)</b><span>40 slide dengan catatan penyaji</span></a>
+<a href="#naskah"><b>Naskah akademik (PDF)</b><span>Baca daring atau unduh, 46 halaman</span></a>
+<a href="Paparan_Kerja_Sama_UNMER_Malang_KBRI_Dakar.pptx" download><b>Unduh paparan (PPTX)</b><span>40 slide dengan catatan penyaji</span></a>
 </div>
-<p class="sm mut" style="margin-top:18px">Data kawasan: paparan KBRI Dakar 10 Desember 2026 (IMF WEO, Bank Dunia WDI, UNDP HDR 2026, UNESCO UIS). Naskah lengkap tersedia sebagai dokumen terpisah. Calon mitra adalah bahan penjajakan, bukan kerja sama yang sudah disepakati.</p>
+<p class="sm mut" style="margin-top:18px">Data kawasan: paparan KBRI Dakar 10 Desember 2026 (IMF WEO, Bank Dunia WDI, UNDP HDR 2026, UNESCO UIS). Naskah lengkap dapat dibaca dan diunduh di menu <a href="#naskah">Naskah akademik</a>. Calon mitra adalah bahan penjajakan, bukan kerja sama yang sudah disepakati.</p>
 </div>
 </section>
 
@@ -307,6 +307,41 @@ img.fit{width:100%;height:auto;border-radius:10px;display:block}
 .thumbs{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}.thumbs button{padding:0;min-height:auto;border:2px solid transparent;border-radius:8px;background:none}.thumbs button[aria-pressed=true]{border-color:var(--gold)}.thumbs img{width:64px;height:48px;object-fit:cover;border-radius:6px;display:block}.loc{border-bottom:1px solid var(--line);padding:8px 0}.loc button{min-height:auto;padding:4px 0;border:0;background:none;text-align:left;font-weight:600;color:inherit}
 .sw{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:4px}
 </style>
+<!-- ============ NASKAH ============ -->
+<style>
+.nk{display:grid;gap:28px;grid-template-columns:minmax(160px,250px) minmax(0,1fr);align-items:start}
+@media(max-width:700px){.nk{grid-template-columns:1fr}.nk .cov{max-width:200px}}
+.nk>*{min-width:0}.toc a{min-width:0;overflow-wrap:anywhere}
+.nk .cov img{width:100%;height:auto;display:block;border-radius:6px;border:1px solid var(--line);box-shadow:0 6px 18px #00000026}
+.nk .cov figcaption{margin-top:8px}
+.nk .ttl{font-size:clamp(20px,2.4vw,26px);line-height:1.2;margin:0 0 6px}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 24px}
+.acts a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;font-weight:600}
+.acts a.pri{background:var(--band);color:#fff;border-color:var(--band)}
+.toc{list-style:none;padding:0;margin:0;columns:2 280px;column-gap:28px}
+.toc li{break-inside:avoid;display:flex;gap:10px;justify-content:space-between;padding:8px 0;border-bottom:1px dotted var(--line)}
+.toc span{flex:none;color:var(--mut);font-variant-numeric:tabular-nums;white-space:nowrap}
+.pdfv{width:100%;height:min(85vh,1100px);border:1px solid var(--line);border-radius:10px;background:#fff;margin-top:12px}
+</style>
+<section class="view" id="naskah"><div class="wrap band">
+<h2>Naskah akademik</h2>
+<div class="nk">
+<figure class="cov" style="margin:0"><a href="Naskah_Akademik_Kerja_Sama_UNMER_Malang_KBRI_Dakar.pdf" target="_blank" rel="noopener"><img src="assets/naskah-sampul.jpg" alt="Sampul naskah akademik peluang kerja sama UNMER Malang dengan negara akreditasi KBRI Dakar" width="480" height="678" loading="lazy"></a><figcaption class="sm mut">Foto sampul: Perpustakaan UCAD, Dakar (Wikimedia Commons, CC BY-SA 3.0).</figcaption></figure>
+<div>
+<p class="ttl"><b>Peluang Kerja Sama Universitas Merdeka Malang dengan Negara-Negara Akreditasi KBRI Dakar</b></p>
+<p>Pemetaan Tri Dharma per fakultas dan program studi, potensi kerja sama menurut kebutuhan negara, klaster prioritas daring dan fisik, serta linimasa pelaksanaan 2027–2029.</p>
+<p class="sm mut">Buku A4 · 46 halaman · PDF 1,1 MB · Disusun oleh Wakil Rektor Bidang Kerja Sama bersama BK dan OIA UNMER Malang · Malang, Desember 2026 · Draf 1.0 untuk pembahasan pimpinan, dekan, dan ketua program studi</p>
+<div class="acts"><a class="pri" href="Naskah_Akademik_Kerja_Sama_UNMER_Malang_KBRI_Dakar.pdf" target="_blank" rel="noopener">Buka PDF</a><a href="Naskah_Akademik_Kerja_Sama_UNMER_Malang_KBRI_Dakar.pdf" download>Unduh PDF</a><a href="Paparan_Kerja_Sama_UNMER_Malang_KBRI_Dakar.pptx" download>Unduh paparan (PPTX)</a></div>
+<h3>Daftar isi</h3>
+<ol class="toc" id="nkToc"></ol>
+<p class="sm mut" style="margin-top:10px">Klik judul untuk membuka PDF tepat di bagian itu. Angka di kanan adalah halaman pada berkas PDF.</p>
+</div></div>
+<h3 style="margin-top:32px">Baca di halaman ini</h3>
+<p class="sm">Pratinjau dimuat hanya bila diminta karena ukuran berkas 1,1 MB. Sebagian browser ponsel tidak menampilkan PDF di dalam halaman; gunakan <b>Buka PDF</b>.</p>
+<button type="button" id="nkLoad" class="pri">Tampilkan pratinjau PDF</button>
+<div id="nkView"></div>
+</div></section>
+
 <section class="view" id="peta"><div class="wrap band">
 <h2>Peta wilayah akreditasi KBRI Dakar dan geotag kegiatan</h2>
 <p>Cari atau klik titik untuk melihat foto, penjelasan, dan laman rujukan. Foto dari Wikimedia Commons dan ringkasan Wikipedia dimuat langsung saat titik dibuka. Koordinat ditandai pada tingkat kota atau kawasan.</p>
@@ -538,6 +573,9 @@ const UNITS = [
 
 /* ---------- router ---------- */
 const views = $$('.view').map(v => v.id);
+const NKPDF = 'Naskah_Akademik_Kerja_Sama_UNMER_Malang_KBRI_Dakar.pdf', NKTOC = [["Kata Pengantar", 3], ["Daftar Isi", 4], ["Ringkasan Eksekutif", 7], ["Bab I Pendahuluan", 9], ["Bab II Landasan Kebijakan dan Kerangka Konseptual", 11], ["Bab III Profil Kawasan: Delapan Negara Akreditasi KBRI Dakar", 14], ["Bab IV Profil dan Kapasitas UNMER Malang", 18], ["Bab V Pemetaan Peluang Tri Dharma", 21], ["Bab VI Rencana per Fakultas dan Program Studi", 29], ["Bab VII Peta Kemungkinan, Jadwal, dan Linimasa", 34], ["Bab VIII Mekanisme Pelaksanaan, Pembiayaan, dan Tata Kelola", 38], ["Bab IX Penutup", 41], ["Daftar Pustaka", 42], ["Lampiran", 44]];
+$('#nkToc').innerHTML = NKTOC.map(([t, p]) => `<li><a href="${NKPDF}#page=${p}" target="_blank" rel="noopener">${esc(t)}</a><span>hlm. ${p}</span></li>`).join('');
+$('#nkLoad').addEventListener('click', () => { $('#nkView').innerHTML = `<iframe class="pdfv" src="${NKPDF}#view=FitH" title="Pratinjau naskah akademik (PDF)"></iframe>`; $('#nkLoad').hidden = true; });
 function route(){
   let h; try { h = decodeURIComponent(location.hash.slice(1)) || 'beranda'; } catch(e){ h = 'beranda'; }
   let target = document.getElementById(h);
@@ -878,6 +916,8 @@ function goLoc(i){ if($('#peta').classList.contains('on')){ drawMap(); selectLoc
 function buildIdx(){
   IDX = [];
   C.forEach(c => IDX.push({t: c.name, k: 'Negara', s: [c.capital, c.agenda, c.fields, c.issue, c.kbri, c.politics, c.products.map(p => p.name + ' ' + p.fact).join(' '), c.partners.map(p => p.name).join(' ')].join(' '), go: () => nav('#c-' + c.id)}));
+  IDX.push({t: 'Naskah akademik (PDF)', k: 'Buku', s: 'naskah akademik buku pdf unduh baca daftar isi', go: () => nav('#naskah')});
+  NKTOC.forEach(([t, p]) => IDX.push({t, k: 'Naskah akademik · hlm. ' + p, s: 'naskah akademik buku bab ' + t, go: () => nav('#naskah')}));
   M.locs.forEach((l, i) => IDX.push({t: l.name, k: 'Geotag · ' + CAT[l.cat][0] + ' · ' + byId[l.c].name, s: l.note + ' ' + l.q + ' ' + byId[l.c].capital, go: () => goLoc(i)}));
   CT.forEach(r => IDX.push({t: r[0] + ' · ' + r[1], k: 'Pengajaran kolaboratif', s: r.slice(2).join(' ') + ' ' + byId[r[7]].name, go: () => nav('#' + r[0].toLowerCase())}));
   RR.forEach(r => IDX.push({t: r[0] + ' · ' + r[1], k: 'Riset bersama', s: r[2], go: () => nav('#s12')}));
