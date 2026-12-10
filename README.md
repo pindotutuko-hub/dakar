@@ -34,3 +34,10 @@ Skenario tersimpan memakai `localStorage` peramban masing-masing.
 - Batas negara: Natural Earth 1:50 juta (paket `world-atlas`), domain publik.
 - Calon mitra adalah bahan penjajakan, bukan kerja sama yang sudah disepakati.
 - Koordinat geotag bersifat perkiraan pada tingkat kota.
+
+## Fitur tambahan (Desember 2026)
+
+- **Peta Dakar** memakai Leaflet dengan peta dasar OpenStreetMap (pilihan peta terang CARTO): bisa zoom, digeser ke negara lain, titik berdekatan dikelompokkan.
+- **Jaringan UNMER**: peta mitra kerja sama internasional dan nasional UNMER Malang (`data/kerjasama.json`). Klik titik atau baris tabel untuk melihat kegiatan, unit pelaksana, SDGs, dan sumber. Data dari Monitoring IA Prodi Arsitektur (hanya lembaga, lokasi, jenis kegiatan, tanggal) serta laman OIA UNMER dan berita yang dapat ditelusuri. Data dibangun dari `build/kerjasama_data.py`.
+- **SDGs**: rekap kontribusi kegiatan kerja sama dan program usulan KBRI Dakar terhadap 17 SDGs. Ikon resmi PBB dimuat dari `assets/sdg/sdg-01.png` … `sdg-17.png` bila tersedia; tanpa berkas itu tampil label teks.
+- **Naskah**: baca, buka, dan unduh naskah akademik PDF; daftar isi membuka PDF di halaman bab.

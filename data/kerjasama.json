@@ -1,0 +1,1715 @@
+{
+"hub": {
+"n": "Universitas Merdeka Malang",
+"k": "Kota Malang",
+"lat": -7.9797,
+"lon": 112.6304
+},
+"partners": [
+{
+"id": "kanazawa",
+"n": "Kanazawa University",
+"k": "Kanazawa",
+"ng": "Jepang",
+"s": "int",
+"t": "pt",
+"lat": 36.5446,
+"lon": 136.7058,
+"p": "kota",
+"a": [
+{
+"d": "2026-08-22",
+"j": "PkM",
+"x": "PkM internasional \"Kampung Heritage Kayutangan\" bersama mitra masyarakat Kampoeng Heritage Kajoetangan, Kota Malang",
+"g": [
+11,
+17
+],
+"src": [
+"Data Monitoring IA Prodi Arsitektur (internal UNMER)",
+""
+],
+"u": "S1 dan S2 Arsitektur"
+},
+{
+"d": "2023-11",
+"j": "Beasiswa",
+"x": "Sosialisasi beasiswa doktor MEXT 2024 di Kanazawa University",
+"g": [
+4
+],
+"src": [
+"Laman OIA UNMER",
+"https://oia.unmer.ac.id/author/oia-adm/page/10/"
+],
+"u": ""
+},
+{
+"d": "2020-11",
+"j": "Pertukaran mahasiswa",
+"x": "Tiga mahasiswa Teknik Elektro menyelesaikan pertukaran satu tahun di Kanazawa University",
+"g": [
+4,
+17
+],
+"src": [
+"Berita OIA UNMER",
+"https://oia.unmer.ac.id/2020/11/19/kanazawa-university-student-exchange-program/"
+],
+"u": "S1 Teknik Elektro"
+},
+{
+"d": "2017-04-25",
+"j": "Kunjungan",
+"x": "Kunjungan Rektor UNMER Malang; Kanazawa menyebut UNMER mitra tingkat universitas; pembahasan pertukaran mahasiswa",
+"g": [
+4,
+17
+],
+"src": [
+"Kanazawa University News",
+"https://www.kanazawa-u.ac.jp/e-news/46917"
+],
+"u": ""
+}
+]
+},
+{
+"id": "ucsi",
+"n": "UCSI University",
+"k": "Kuala Lumpur",
+"ng": "Malaysia",
+"s": "int",
+"t": "pt",
+"lat": 3.0789,
+"lon": 101.7326,
+"p": "kota",
+"a": [
+{
+"d": "2024-02-26",
+"j": "Riset bersama",
+"x": "Penelitian bersama dengan School of Architecture and Built Environment, Faculty of Engineering",
+"g": [
+11,
+9,
+17
+],
+"src": [
+"Data Monitoring IA Prodi Arsitektur (internal UNMER)",
+""
+],
+"u": "S1 dan S2 Arsitektur"
+},
+{
+"d": "2024-03",
+"j": "LoI",
+"x": "Penandatanganan Letter of Intent UNMER Malang dan UCSI University",
+"g": [
+17
+],
+"src": [
+"Laman OIA UNMER",
+"https://oia.unmer.ac.id/author/oia-adm/page/4/"
+],
+"u": ""
+},
+{
+"d": "2024-03",
+"j": "LoI",
+"x": "Letter of Intent Program Diploma Kepariwisataan dengan Faculty of Hospitality and Tourism Management",
+"g": [
+8,
+4
+],
+"src": [
+"Laman OIA UNMER",
+"https://oia.unmer.ac.id/author/oia-adm/page/7/"
+],
+"u": "Program Diploma Kepariwisataan"
+},
+{
+"d": "2024-03",
+"j": "Kuliah tamu",
+"x": "Kuliah tamu tentang arsitektur dan lingkungan binaan untuk pemberdayaan komunitas",
+"g": [
+11,
+4
+],
+"src": [
+"Laman OIA UNMER",
+"https://oia.unmer.ac.id/author/oia-adm/page/4/"
+],
+"u": "Arsitektur"
+},
+{
+"d": "2024-03",
+"j": "IA",
+"x": "Diskusi kelompok terarah dan perjanjian implementasi penulisan book chapter",
+"g": [
+4,
+17
+],
+"src": [
+"Laman OIA UNMER",
+"https://oia.unmer.ac.id/author/oia-adm/page/4/"
+],
+"u": ""
+},
+{
+"d": "2024-05-28",
+"j": "Penjajakan",
+"x": "Diskusi kerja sama Pascasarjana UNMER dengan UCSI University",
+"g": [
+4,
+17
+],
+"src": [
+"Laman OIA UNMER",
+"https://oia.unmer.ac.id/author/oia-adm/page/5/"
+],
+"u": "Pascasarjana"
+},
+{
+"d": "2024-01",
+"j": "Pertukaran mahasiswa",
+"x": "Inisiasi pertukaran mahasiswa Fakultas Teknologi Informasi dengan Institute of Computer Science and Digital Innovation",
+"g": [
+4,
+9
+],
+"src": [
+"Laman OIA UNMER",
+"https://oia.unmer.ac.id/author/oia-adm/page/8/"
+],
+"u": "Fakultas Teknologi Informasi"
+},
+{
+"d": "2023-12",
+"j": "Kunjungan",
+"x": "Kunjungan akademik Fakultas Teknologi Informasi ke UCSI University",
+"g": [
+4
+],
+"src": [
+"Laman OIA UNMER",
+"https://oia.unmer.ac.id/author/oia-adm/page/9/"
+],
+"u": "Fakultas Teknologi Informasi"
+}
+]
+},
+{
+"id": "fujian",
+"n": "Fujian Provincial Department of Housing and Urban-Rural Development",
+"k": "Fuzhou",
+"ng": "Tiongkok",
+"s": "int",
+"t": "pem",
+"lat": 26.0745,
+"lon": 119.2965,
+"p": "kota",
+"a": [
+{
+"d": "2025-05-15",
+"j": "Penjajakan",
+"x": "Dialog akademik dan penjajakan kemitraan riset dengan delegasi Provinsi Fujian (bersama Fujian Provincial Urban and Rural Planning and Design Institute), luring di UNMER",
+"g": [
+11,
+17
+],
+"src": [
+"Data Monitoring IA Prodi Arsitektur (internal UNMER)",
+""
+],
+"u": "S2 Arsitektur"
+},
+{
+"d": "2025-05-16",
+"j": "Kunjungan",
+"x": "Malang Heritage Field Trip bersama delegasi Provinsi Fujian di kawasan heritage Kota Malang",
+"g": [
+11,
+17
+],
+"src": [
+"Data Monitoring IA Prodi Arsitektur (internal UNMER)",
+""
+],
+"u": "S1 dan S2 Arsitektur"
+}
+]
+},
+{
+"id": "mahidol",
+"n": "Mahidol University",
+"k": "Salaya, Nakhon Pathom",
+"ng": "Thailand",
+"s": "int",
+"t": "pt",
+"lat": 13.7934,
+"lon": 100.3225,
+"p": "kota",
+"a": [
+{
+"d": "2026-01-19",
+"j": "Pertukaran mahasiswa",
+"x": "Mahasiswa UNMER berangkat ke Mahidol University; program Sustainability Connect 2026 bersama Faculty of Environment and Resource Studies (ENVI), 19–23 Januari 2026",
+"g": [
+4,
+13,
+17
+],
+"src": [
+"TIMES Indonesia",
+"https://timesindonesia.co.id/indonesia-positif/578491/unmer-go-global-sustainability-connect-2026-hadirkan-pengalaman-akademik-internasional"
+],
+"u": ""
+},
+{
+"d": "2025-11-24",
+"j": "MoU",
+"x": "Penandatanganan kerja sama (laman OIA menyebut MoU; TIMES Indonesia menyebut Letter of Intent); agenda pertukaran mahasiswa tiga minggu",
+"g": [
+4,
+13,
+17
+],
+"src": [
+"TIMES Indonesia",
+"https://timesindonesia.co.id/indonesia-positif/566962/unmer-malang-bersama-mahidol-university-perkuat-aksi-lingkungan-dan-pendidikan-berkelanjutan"
+],
+"u": ""
+},
+{
+"d": "2023-01-11",
+"j": "Penjajakan",
+"x": "Pertemuan kerja sama dengan Mahidol University",
+"g": [
+17
+],
+"src": [
+"Berita OIA UNMER",
+"https://oia.unmer.ac.id/category/news/page/2/"
+],
+"u": ""
+}
+]
+},
+{
+"id": "rmutk",
+"n": "Rajamangala University of Technology Krungthep",
+"k": "Bangkok",
+"ng": "Thailand",
+"s": "int",
+"t": "pt",
+"lat": 13.7563,
+"lon": 100.5018,
+"p": "kota",
+"a": [
+{
+"d": "2023-12",
+"j": "MoA",
+"x": "MoA Pascasarjana UNMER dengan Institute of Science and Culture; diskusi gelar bersama dan alih kredit; kuliah tamu dan diskusi panel",
+"g": [
+4,
+17
+],
+"src": [
+"Laman OIA UNMER",
+"https://oia.unmer.ac.id/author/oia-adm/page/9/"
+],
+"u": "Pascasarjana"
+},
+{
+"d": "2023-08",
+"j": "Pertukaran mahasiswa",
+"x": "Mahasiswa pascasarjana ISIC RMUTK belajar bahasa di UNMER Malang",
+"g": [
+4
+],
+"src": [
+"Berita OIA UNMER",
+"https://oia.unmer.ac.id/category/news/page/2/"
+],
+"u": ""
+},
+{
+"d": "2022-11-26",
+"j": "MoU",
+"x": "Penandatanganan MoU UNMER Malang dan RMUTK",
+"g": [
+17
+],
+"src": [
+"Berita OIA UNMER",
+"https://oia.unmer.ac.id/category/news/page/3/"
+],
+"u": ""
+}
+]
+},
+{
+"id": "siam",
+"n": "Siam University",
+"k": "Bangkok",
+"ng": "Thailand",
+"s": "int",
+"t": "pt",
+"lat": 13.7563,
+"lon": 100.5018,
+"p": "kota",
+"a": [
+{
+"d": "2022-11-25",
+"j": "Penjajakan",
+"x": "Pertemuan penjajakan kerja sama",
+"g": [
+17
+],
+"src": [
+"Berita OIA UNMER",
+"https://oia.unmer.ac.id/category/news/page/3/"
+],
+"u": ""
+}
+]
+},
+{
+"id": "thaiglobal",
+"n": "Thai Global Business Administration Technological College",
+"k": "Thailand (kota tidak disebut)",
+"ng": "Thailand",
+"s": "int",
+"t": "pt",
+"lat": 15.87,
+"lon": 100.99,
+"p": "negara",
+"a": [
+{
+"d": "2023-01-26",
+"j": "Kunjungan",
+"x": "Kunjungan dari Thai Global Business Administration Technological College",
+"g": [
+17
+],
+"src": [
+"Berita OIA UNMER",
+"https://oia.unmer.ac.id/category/news/page/2/"
+],
+"u": ""
+},
+{
+"d": "2022-11-25",
+"j": "MoU",
+"x": "Penandatanganan MoU",
+"g": [
+17
+],
+"src": [
+"Berita OIA UNMER",
+"https://oia.unmer.ac.id/category/news/page/4/"
+],
+"u": ""
+}
+]
+},
+{
+"id": "camtech",
+"n": "Cambodia University of Technology and Science (CamTech)",
+"k": "Phnom Penh",
+"ng": "Kamboja",
+"s": "int",
+"t": "pt",
+"lat": 11.5564,
+"lon": 104.9282,
+"p": "kota",
+"a": [
+{
+"d": "2024-03-27",
+"j": "Penjajakan",
+"x": "Diskusi inisiasi pertukaran mahasiswa dengan CamTech",
+"g": [
+4,
+17
+],
+"src": [
+"Laman OIA UNMER",
+"https://oia.unmer.ac.id/author/oia-adm/page/6/"
+],
+"u": ""
+},
+{
+"d": "2023-08-03",
+"j": "MoU",
+"x": "Penandatanganan MoU dan Indonesia–Cambodia Symposium on Higher Education Innovation",
+"g": [
+4,
+9,
+17
+],
+"src": [
+"Berita OIA UNMER",
+"https://oia.unmer.ac.id/category/news/"
+],
+"u": ""
+},
+{
+"d": "2023-08",
+"j": "Pertukaran mahasiswa",
+"x": "CAMTECH–UNMER Student Exchange Program, 2–12 Agustus 2023: sepuluh mahasiswa CamTech di UNMER Malang",
+"g": [
+4,
+17
+],
+"src": [
+"Berita OIA UNMER",
+"https://oia.unmer.ac.id/category/news/"
+],
+"u": ""
+}
+]
+},
+{
+"id": "num",
+"n": "National University of Management",
+"k": "Phnom Penh",
+"ng": "Kamboja",
+"s": "int",
+"t": "pt",
+"lat": 11.5564,
+"lon": 104.9282,
+"p": "kota",
+"a": [
+{
+"d": "2024-06-06",
+"j": "Penjajakan",
+"x": "Diskusi inisiasi pertukaran mahasiswa; penjajakan dengan Fakultas Ekonomi dan Bisnis (21 Mei 2024)",
+"g": [
+4,
+8
+],
+"src": [
+"Laman OIA UNMER",
+"https://oia.unmer.ac.id/author/oia-adm/page/5/"
+],
+"u": "Fakultas Ekonomi dan Bisnis"
+}
+]
+},
+{
+"id": "acleda",
+"n": "ACLEDA University of Business",
+"k": "Phnom Penh",
+"ng": "Kamboja",
+"s": "int",
+"t": "pt",
+"lat": 11.5564,
+"lon": 104.9282,
+"p": "kota",
+"a": [
+{
+"d": "2024-05-29",
+"j": "Penjajakan",
+"x": "Diskusi kerja sama dengan Fakultas Ekonomi dan Bisnis",
+"g": [
+4,
+8
+],
+"src": [
+"Laman OIA UNMER",
+"https://oia.unmer.ac.id/author/oia-adm/page/5/"
+],
+"u": "Fakultas Ekonomi dan Bisnis"
+}
+]
+},
+{
+"id": "uef",
+"n": "Ho Chi Minh City University of Economics and Finance",
+"k": "Ho Chi Minh City",
+"ng": "Vietnam",
+"s": "int",
+"t": "pt",
+"lat": 10.7769,
+"lon": 106.7009,
+"p": "kota",
+"a": [
+{
+"d": "2024-01",
+"j": "MoU",
+"x": "Upacara penandatanganan MoU",
+"g": [
+4,
+17
+],
+"src": [
+"Laman OIA UNMER",
+"https://oia.unmer.ac.id/author/oia-adm/page/8/"
+],
+"u": ""
+}
+]
+},
+{
+"id": "harambee",
+"n": "Harambee University",
+"k": "Adama",
+"ng": "Etiopia",
+"s": "int",
+"t": "pt",
+"lat": 8.5414,
+"lon": 39.2689,
+"p": "kota",
+"a": [
+{
+"d": "2023-10-21",
+"j": "MoA",
+"x": "MoA Pascasarjana UNMER dengan Postgraduate and International Relation Harambee University",
+"g": [
+4,
+17
+],
+"src": [
+"Berita OIA UNMER",
+"https://oia.unmer.ac.id/category/news/"
+],
+"u": "Pascasarjana"
+},
+{
+"d": "2023-10-21",
+"j": "Kuliah tamu",
+"x": "Kuliah umum internasional bersama Harambee University dan KBRI Addis Ababa (Etiopia, Djibouti, Uni Afrika)",
+"g": [
+4,
+17
+],
+"src": [
+"Berita OIA UNMER",
+"https://oia.unmer.ac.id/category/news/"
+],
+"u": ""
+},
+{
+"d": "2023-01",
+"j": "MoU",
+"x": "Penandatanganan MoU dengan dukungan KBRI untuk Etiopia",
+"g": [
+4,
+17
+],
+"src": [
+"Berita OIA UNMER",
+"https://oia.unmer.ac.id/category/news/page/2/"
+],
+"u": ""
+}
+]
+},
+{
+"id": "rtu",
+"n": "Rizal Technological University",
+"k": "Mandaluyong, Metro Manila",
+"ng": "Filipina",
+"s": "int",
+"t": "pt",
+"lat": 14.5794,
+"lon": 121.0359,
+"p": "kota",
+"a": [
+{
+"d": "2022-11-29",
+"j": "Pengajaran kolaboratif",
+"x": "Webinar pengajaran kolaboratif internasional bidang kewirausahaan",
+"g": [
+4,
+8
+],
+"src": [
+"Arsip OIA Desember 2022",
+"https://oia.unmer.ac.id/2022/12/"
+],
+"u": ""
+},
+{
+"d": "2022-09-14",
+"j": "Penjajakan",
+"x": "Diskusi daring pelaksanaan MoU",
+"g": [
+17
+],
+"src": [
+"Berita OIA UNMER",
+"https://oia.unmer.ac.id/category/news/page/5/"
+],
+"u": ""
+}
+]
+},
+{
+"id": "cpu",
+"n": "Central Philippine University",
+"k": "Iloilo City",
+"ng": "Filipina",
+"s": "int",
+"t": "pt",
+"lat": 10.7202,
+"lon": 122.5621,
+"p": "kota",
+"a": [
+{
+"d": "2024-10-10",
+"j": "Penjajakan",
+"x": "Diskusi agenda internasional UNMER Malang dan Central Philippine University",
+"g": [
+17
+],
+"src": [
+"Laman OIA UNMER",
+"https://oia.unmer.ac.id/author/oia-adm/page/3/"
+],
+"u": ""
+},
+{
+"d": "2022-09-13",
+"j": "Pengajaran kolaboratif",
+"x": "Pertemuan daring dosen Fakultas Teknik untuk tindak lanjut kerja sama pengajaran kolaboratif",
+"g": [
+4,
+9
+],
+"src": [
+"Berita OIA UNMER",
+"https://oia.unmer.ac.id/category/news/page/5/"
+],
+"u": "Fakultas Teknik"
+}
+]
+},
+{
+"id": "uthm",
+"n": "Universiti Tun Hussein Onn Malaysia",
+"k": "Batu Pahat, Johor",
+"ng": "Malaysia",
+"s": "int",
+"t": "pt",
+"lat": 1.8548,
+"lon": 102.9325,
+"p": "kota",
+"a": [
+{
+"d": "2024-03-27",
+"j": "Penjajakan",
+"x": "Diskusi prospek kerja sama Fakultas Teknik UNMER dan Fakultas Teknik UTHM",
+"g": [
+9,
+17
+],
+"src": [
+"Laman OIA UNMER",
+"https://oia.unmer.ac.id/author/oia-adm/page/4/"
+],
+"u": "Fakultas Teknik"
+}
+]
+},
+{
+"id": "utem",
+"n": "Universiti Teknikal Malaysia Melaka (UTeM)",
+"k": "Melaka",
+"ng": "Malaysia",
+"s": "int",
+"t": "pt",
+"lat": 2.1896,
+"lon": 102.2501,
+"p": "kota",
+"a": [
+{
+"d": "2024-02",
+"j": "Pertukaran mahasiswa",
+"x": "Sosialisasi program pertukaran mahasiswa UTeM di Fakultas Teknik",
+"g": [
+4,
+9
+],
+"src": [
+"Laman OIA UNMER",
+"https://oia.unmer.ac.id/author/oia-adm/page/8/"
+],
+"u": "Fakultas Teknik"
+}
+]
+},
+{
+"id": "iium",
+"n": "International Islamic University Malaysia",
+"k": "Gombak, Selangor",
+"ng": "Malaysia",
+"s": "int",
+"t": "pt",
+"lat": 3.251,
+"lon": 101.7348,
+"p": "kota",
+"a": [
+{
+"d": "2023-11",
+"j": "Penjajakan",
+"x": "Diskusi kerja sama Fakultas Hukum UNMER dengan IIUM",
+"g": [
+16,
+4
+],
+"src": [
+"Laman OIA UNMER",
+"https://oia.unmer.ac.id/author/oia-adm/page/10/"
+],
+"u": "Fakultas Hukum"
+}
+]
+},
+{
+"id": "ukm",
+"n": "Universiti Kebangsaan Malaysia",
+"k": "Bangi, Selangor",
+"ng": "Malaysia",
+"s": "int",
+"t": "pt",
+"lat": 2.93,
+"lon": 101.7774,
+"p": "kota",
+"a": [
+{
+"d": "2022-10-03",
+"j": "Kunjungan",
+"x": "Kunjungan kampus",
+"g": [
+17
+],
+"src": [
+"Berita OIA UNMER",
+"https://oia.unmer.ac.id/category/news/page/5/"
+],
+"u": ""
+}
+]
+},
+{
+"id": "umt",
+"n": "Universiti Malaysia Terengganu",
+"k": "Kuala Terengganu",
+"ng": "Malaysia",
+"s": "int",
+"t": "pt",
+"lat": 5.3302,
+"lon": 103.1408,
+"p": "kota",
+"a": [
+{
+"d": "2022-08-15",
+"j": "Penjajakan",
+"x": "Pertemuan daring membahas kerja sama lanjutan",
+"g": [
+17
+],
+"src": [
+"Berita OIA UNMER",
+"https://oia.unmer.ac.id/category/news/page/6/"
+],
+"u": ""
+}
+]
+},
+{
+"id": "razak",
+"n": "Razak Faculty of Technology and Informatics",
+"k": "Kuala Lumpur",
+"ng": "Malaysia",
+"s": "int",
+"t": "pt",
+"lat": 3.139,
+"lon": 101.6869,
+"p": "kota",
+"a": [
+{
+"d": "2023-12",
+"j": "Kunjungan",
+"x": "Kunjungan akademik Fakultas Teknologi Informasi",
+"g": [
+4
+],
+"src": [
+"Laman OIA UNMER",
+"https://oia.unmer.ac.id/author/oia-adm/page/9/"
+],
+"u": "Fakultas Teknologi Informasi"
+}
+]
+},
+{
+"id": "mymou2025",
+"n": "MAHFAA Autism Academy Malaysia; Alkauthar Eduqids Malaysia; Jazro Malaysia",
+"k": "Malaysia (kota tidak disebut)",
+"ng": "Malaysia",
+"s": "int",
+"t": "lain",
+"lat": 4.2105,
+"lon": 101.9758,
+"p": "negara",
+"a": [
+{
+"d": "2025-06-02",
+"j": "MoU",
+"x": "Penandatanganan MoU dengan MAHFAA Autism Academy Malaysia",
+"g": [
+4,
+10,
+17
+],
+"src": [
+"Laman OIA UNMER",
+"https://oia.unmer.ac.id/author/oia-adm/page/2/"
+],
+"u": ""
+},
+{
+"d": "2025-06-02",
+"j": "MoU",
+"x": "Penandatanganan MoU dengan Alkauthar Eduqids Malaysia dan Jazro Malaysia",
+"g": [
+4,
+17
+],
+"src": [
+"Laman OIA UNMER",
+"https://oia.unmer.ac.id/author/oia-adm/page/3/"
+],
+"u": ""
+}
+]
+},
+{
+"id": "dayeh",
+"n": "Da-Yeh University",
+"k": "Changhua",
+"ng": "Taiwan",
+"s": "int",
+"t": "pt",
+"lat": 24.0518,
+"lon": 120.5161,
+"p": "kota",
+"a": [
+{
+"d": "2025-09-03",
+"j": "MoU",
+"x": "Penandatanganan MoU",
+"g": [
+4,
+17
+],
+"src": [
+"Laman OIA UNMER",
+"https://oia.unmer.ac.id/author/oia-adm/page/2/"
+],
+"u": ""
+}
+]
+},
+{
+"id": "nfu",
+"n": "National Formosa University",
+"k": "Huwei, Yunlin",
+"ng": "Taiwan",
+"s": "int",
+"t": "pt",
+"lat": 23.7035,
+"lon": 120.4302,
+"p": "kota",
+"a": [
+{
+"d": "2024-05-09",
+"j": "Beasiswa",
+"x": "Sosialisasi beasiswa doktor untuk dosen UNMER",
+"g": [
+4
+],
+"src": [
+"Laman OIA UNMER",
+"https://oia.unmer.ac.id/author/oia-adm/page/6/"
+],
+"u": ""
+}
+]
+},
+{
+"id": "zepc",
+"n": "Zhengzhou Electric Power College",
+"k": "Zhengzhou",
+"ng": "Tiongkok",
+"s": "int",
+"t": "pt",
+"lat": 34.7466,
+"lon": 113.6254,
+"p": "kota",
+"a": [
+{
+"d": "2022-10-26",
+"j": "MoU",
+"x": "Penandatanganan MoU",
+"g": [
+4,
+17
+],
+"src": [
+"Berita OIA UNMER",
+"https://oia.unmer.ac.id/category/news/page/4/"
+],
+"u": ""
+}
+]
+},
+{
+"id": "ruipan",
+"n": "Beijing RuiPan International Education Technology Co., Ltd.",
+"k": "Beijing",
+"ng": "Tiongkok",
+"s": "int",
+"t": "ind",
+"lat": 39.9042,
+"lon": 116.4074,
+"p": "kota",
+"a": [
+{
+"d": "2022-08-05",
+"j": "Penjajakan",
+"x": "Pertemuan daring lanjutan kerja sama",
+"g": [
+4,
+17
+],
+"src": [
+"Berita OIA UNMER",
+"https://oia.unmer.ac.id/category/news/page/6/"
+],
+"u": ""
+}
+]
+},
+{
+"id": "yamaguchi",
+"n": "Yamaguchi University",
+"k": "Yamaguchi",
+"ng": "Jepang",
+"s": "int",
+"t": "pt",
+"lat": 34.1858,
+"lon": 131.4714,
+"p": "kota",
+"a": [
+{
+"d": "2022-10-07",
+"j": "Penjajakan",
+"x": "Pertemuan daring penjajakan kerja sama",
+"g": [
+17
+],
+"src": [
+"Berita OIA UNMER",
+"https://oia.unmer.ac.id/category/news/page/5/"
+],
+"u": ""
+}
+]
+},
+{
+"id": "ufe",
+"n": "University of Finance and Economics",
+"k": "Ulaanbaatar",
+"ng": "Mongolia",
+"s": "int",
+"t": "pt",
+"lat": 47.8864,
+"lon": 106.9057,
+"p": "kota",
+"a": [
+{
+"d": "2022-10-19",
+"j": "Penjajakan",
+"x": "Pertemuan daring penjajakan kerja sama",
+"g": [
+17
+],
+"src": [
+"Berita OIA UNMER",
+"https://oia.unmer.ac.id/category/news/page/4/"
+],
+"u": ""
+}
+]
+},
+{
+"id": "curtin",
+"n": "Curtin University",
+"k": "Perth",
+"ng": "Australia",
+"s": "int",
+"t": "pt",
+"lat": -31.9523,
+"lon": 115.8613,
+"p": "kota",
+"a": [
+{
+"d": "",
+"j": "Mitra terdaftar",
+"x": "Tercantum sebagai mitra di laman Our Collaboration atau beranda OIA UNMER; rincian kegiatan belum dimuat",
+"g": [
+17
+],
+"src": [
+"Laman Our Collaboration OIA UNMER",
+"https://oia.unmer.ac.id/our-collaborate/"
+],
+"u": ""
+}
+]
+},
+{
+"id": "uitm",
+"n": "Universiti Teknologi MARA (UiTM)",
+"k": "Shah Alam",
+"ng": "Malaysia",
+"s": "int",
+"t": "pt",
+"lat": 3.0733,
+"lon": 101.5185,
+"p": "kota",
+"a": [
+{
+"d": "",
+"j": "Mitra terdaftar",
+"x": "Tercantum sebagai mitra di laman Our Collaboration atau beranda OIA UNMER; rincian kegiatan belum dimuat",
+"g": [
+17
+],
+"src": [
+"Laman Our Collaboration OIA UNMER",
+"https://oia.unmer.ac.id/our-collaborate/"
+],
+"u": ""
+}
+]
+},
+{
+"id": "gxufe",
+"n": "Guangxi University of Finance and Economics",
+"k": "Nanning",
+"ng": "Tiongkok",
+"s": "int",
+"t": "pt",
+"lat": 22.817,
+"lon": 108.3665,
+"p": "kota",
+"a": [
+{
+"d": "",
+"j": "Mitra terdaftar",
+"x": "Tercantum sebagai mitra di laman Our Collaboration atau beranda OIA UNMER; rincian kegiatan belum dimuat",
+"g": [
+17
+],
+"src": [
+"Laman Our Collaboration OIA UNMER",
+"https://oia.unmer.ac.id/our-collaborate/"
+],
+"u": ""
+}
+]
+},
+{
+"id": "warsaw",
+"n": "University of Warsaw",
+"k": "Warsawa",
+"ng": "Polandia",
+"s": "int",
+"t": "pt",
+"lat": 52.2297,
+"lon": 21.0122,
+"p": "kota",
+"a": [
+{
+"d": "",
+"j": "Mitra terdaftar",
+"x": "Tercantum sebagai mitra di laman Our Collaboration atau beranda OIA UNMER; rincian kegiatan belum dimuat",
+"g": [
+17
+],
+"src": [
+"Laman Our Collaboration OIA UNMER",
+"https://oia.unmer.ac.id/our-collaborate/"
+],
+"u": ""
+}
+]
+},
+{
+"id": "padova",
+"n": "University of Padua",
+"k": "Padova",
+"ng": "Italia",
+"s": "int",
+"t": "pt",
+"lat": 45.4064,
+"lon": 11.8768,
+"p": "kota",
+"a": [
+{
+"d": "",
+"j": "Mitra terdaftar",
+"x": "Tercantum sebagai mitra di laman Our Collaboration atau beranda OIA UNMER; rincian kegiatan belum dimuat",
+"g": [
+17
+],
+"src": [
+"Laman Our Collaboration OIA UNMER",
+"https://oia.unmer.ac.id/our-collaborate/"
+],
+"u": ""
+}
+]
+},
+{
+"id": "konan",
+"n": "Konan University",
+"k": "Kobe",
+"ng": "Jepang",
+"s": "int",
+"t": "pt",
+"lat": 34.6901,
+"lon": 135.1955,
+"p": "kota",
+"a": [
+{
+"d": "",
+"j": "Mitra terdaftar",
+"x": "Tercantum sebagai mitra di laman Our Collaboration atau beranda OIA UNMER; rincian kegiatan belum dimuat",
+"g": [
+17
+],
+"src": [
+"Laman Our Collaboration OIA UNMER",
+"https://oia.unmer.ac.id/our-collaborate/"
+],
+"u": ""
+}
+]
+},
+{
+"id": "maiwp",
+"n": "University College MAIWP",
+"k": "Kuala Lumpur",
+"ng": "Malaysia",
+"s": "int",
+"t": "pt",
+"lat": 3.139,
+"lon": 101.6869,
+"p": "kota",
+"a": [
+{
+"d": "",
+"j": "Mitra terdaftar",
+"x": "Tercantum sebagai mitra di laman Our Collaboration atau beranda OIA UNMER; rincian kegiatan belum dimuat",
+"g": [
+17
+],
+"src": [
+"Beranda OIA UNMER",
+"https://oia.unmer.ac.id/"
+],
+"u": ""
+}
+]
+},
+{
+"id": "inti",
+"n": "INTI International University",
+"k": "Nilai, Negeri Sembilan",
+"ng": "Malaysia",
+"s": "int",
+"t": "pt",
+"lat": 2.8134,
+"lon": 101.759,
+"p": "kota",
+"a": [
+{
+"d": "",
+"j": "Mitra terdaftar",
+"x": "Tercantum sebagai mitra di laman Our Collaboration atau beranda OIA UNMER; rincian kegiatan belum dimuat",
+"g": [
+17
+],
+"src": [
+"Beranda OIA UNMER",
+"https://oia.unmer.ac.id/"
+],
+"u": ""
+}
+]
+},
+{
+"id": "batu",
+"n": "Pemerintah Kota Batu (Dinas Pendidikan)",
+"k": "Kota Batu",
+"ng": "Indonesia",
+"s": "nas",
+"t": "pem",
+"lat": -7.8671,
+"lon": 112.5239,
+"p": "kota",
+"a": [
+{
+"d": "2025-10-30",
+"j": "MoU",
+"x": "Kerja sama Program 1.000 Sarjana Kota Batu, ditandatangani pada UNMER Leadership Series 2025",
+"g": [
+4,
+10
+],
+"src": [
+"TIMES Indonesia",
+"https://timesindonesia.co.id/indonesia-positif/562803/kolaborasi-unmer-dan-pemkot-batu-dorong-lahirnya-pemimpin-inspiratif-lewat-leadership-series-2025"
+],
+"u": ""
+}
+]
+},
+{
+"id": "jombang",
+"n": "Pemerintah Kabupaten Jombang",
+"k": "Jombang",
+"ng": "Indonesia",
+"s": "nas",
+"t": "pem",
+"lat": -7.546,
+"lon": 112.2334,
+"p": "kota",
+"a": [
+{
+"d": "2026",
+"j": "Kunjungan",
+"x": "Mahasiswa internasional diperkenalkan pada UMKM industri hijau bersama Pemerintah Kabupaten Jombang",
+"g": [
+8,
+12,
+4
+],
+"src": [
+"Laman OIA UNMER",
+"https://oia.unmer.ac.id/author/oia-adm/"
+],
+"u": ""
+}
+]
+},
+{
+"id": "baladaun",
+"n": "Komunitas Bala Daun Mertasari",
+"k": "Desa Tosari, Kab. Pasuruan",
+"ng": "Indonesia",
+"s": "nas",
+"t": "kom",
+"lat": -7.8917,
+"lon": 112.9044,
+"p": "kec",
+"a": [
+{
+"d": "2026-07-17",
+"j": "IA",
+"x": "MoU, MoA, dan dua IA; studi lapang CSR tahun kedua dengan 23 mahasiswa; FGD dan pelatihan promosi digital UMKM; tema konservasi, reboisasi, dan perlindungan mata air",
+"g": [
+15,
+6,
+8,
+4
+],
+"src": [
+"TIMES Indonesia",
+"https://timesindonesia.co.id/indonesia-positif/599901/dua-tahun-bermitra-prodi-ilmu-komunikasi-unmer-malang-perkuat-sinergi-dengan-komunitas-bala-daun-tosari"
+],
+"u": "S1 Ilmu Komunikasi"
+}
+]
+},
+{
+"id": "kajoetangan",
+"n": "Kampoeng Heritage Kajoetangan",
+"k": "Kayutangan, Kota Malang",
+"ng": "Indonesia",
+"s": "nas",
+"t": "kom",
+"lat": -7.9776,
+"lon": 112.6297,
+"p": "kec",
+"a": [
+{
+"d": "2026-08-22",
+"j": "PkM",
+"x": "Mitra masyarakat PkM internasional \"Kampung Heritage Kayutangan\" bersama Kanazawa University",
+"g": [
+11,
+17
+],
+"src": [
+"Data Monitoring IA Prodi Arsitektur (internal UNMER)",
+""
+],
+"u": "S1 dan S2 Arsitektur"
+}
+]
+},
+{
+"id": "unikama",
+"n": "Universitas PGRI Kanjuruhan Malang (UNIKAMA)",
+"k": "Kota Malang",
+"ng": "Indonesia",
+"s": "nas",
+"t": "pt",
+"lat": -8.0,
+"lon": 112.625,
+"p": "kota",
+"a": [
+{
+"d": "",
+"j": "PkM",
+"x": "Program Pemberdayaan Kemitraan Masyarakat bersama; teknologi tepat guna untuk peternak (didukung DRTPM)",
+"g": [
+2,
+8,
+17
+],
+"src": [
+"TIMES Indonesia",
+"https://timesindonesia.co.id/indonesia-positif/555964/tim-pengabdi-unmer-malang-dan-unikama-hasilkan-teknologi-tepat-guna-untuk-peternak"
+],
+"u": ""
+}
+]
+},
+{
+"id": "permanu",
+"n": "Masyarakat Dusun Lowok, Desa Permanu",
+"k": "Pakisaji, Kab. Malang",
+"ng": "Indonesia",
+"s": "nas",
+"t": "kom",
+"lat": -8.0573,
+"lon": 112.5996,
+"p": "kec",
+"a": [
+{
+"d": "2025",
+"j": "PkM",
+"x": "Program Kemitraan Masyarakat: situs web KLEB untuk promosi wisata budaya seni Topeng Purwa",
+"g": [
+11,
+8
+],
+"src": [
+"TIMES Indonesia",
+"https://timesindonesia.co.id/indonesia-positif/555536/unmer-malang-kembangkan-website-kleb-untuk-promosi-wisata--budaya-seni-topeng-purwa"
+],
+"u": ""
+}
+]
+},
+{
+"id": "jatirejoyoso",
+"n": "PKK Desa Jatirejoyoso",
+"k": "Kepanjen, Kab. Malang",
+"ng": "Indonesia",
+"s": "nas",
+"t": "kom",
+"lat": -8.1302,
+"lon": 112.5722,
+"p": "kec",
+"a": [
+{
+"d": "2025",
+"j": "PkM",
+"x": "Pengelolaan limbah kulit untuk ekonomi hijau",
+"g": [
+12,
+8
+],
+"src": [
+"TIMES Indonesia",
+"https://timesindonesia.co.id/indonesia-positif/553286/unmer-malang-kembangkan-ekonomi-hijau-berbasis-limbah-kulit"
+],
+"u": ""
+}
+]
+},
+{
+"id": "maguan",
+"n": "Masyarakat Desa Maguan",
+"k": "Ngajum, Kab. Malang",
+"ng": "Indonesia",
+"s": "nas",
+"t": "kom",
+"lat": -8.0889,
+"lon": 112.5361,
+"p": "kec",
+"a": [
+{
+"d": "2025-09-16",
+"j": "PkM",
+"x": "Penerapan teknologi smart aquaculture untuk pemberdayaan masyarakat",
+"g": [
+2,
+9,
+8
+],
+"src": [
+"TIMES Indonesia",
+"https://timesindonesia.co.id/indonesia-positif/555310/penerapan-teknologi-smart-aquaculture-untuk-pemberdayaan-masyarakat-desa-maguan-oleh-unmer-malang"
+],
+"u": ""
+}
+]
+},
+{
+"id": "poncokusumo",
+"n": "Pokdarwis Poncokusumo",
+"k": "Poncokusumo, Kab. Malang",
+"ng": "Indonesia",
+"s": "nas",
+"t": "kom",
+"lat": -8.0466,
+"lon": 112.7866,
+"p": "kec",
+"a": [
+{
+"d": "",
+"j": "PkM",
+"x": "Pengembangan desa wisata digital berkelanjutan",
+"g": [
+8,
+9
+],
+"src": [
+"TIMES Indonesia",
+"https://timesindonesia.co.id/indonesia-positif/556547/unmer-malang-dan-pokdarwis-poncokusumo-kembangkan-desa-wisata-digital-berkelanjutan"
+],
+"u": ""
+}
+]
+},
+{
+"id": "kalipare",
+"n": "Kelompok Masyarakat Nila Sari",
+"k": "Kalipare, Kab. Malang",
+"ng": "Indonesia",
+"s": "nas",
+"t": "kom",
+"lat": -8.1956,
+"lon": 112.442,
+"p": "kec",
+"a": [
+{
+"d": "",
+"j": "PkM",
+"x": "Pendampingan produk abon ikan dan pemasaran digital",
+"g": [
+2,
+8
+],
+"src": [
+"TIMES Indonesia",
+"https://timesindonesia.co.id/indonesia-positif/565552/dari-panen-mentah-ke-produk-bernilai-unmer-malang-berdayakan-pokmas-nila-sari-di-kalipare"
+],
+"u": ""
+}
+]
+},
+{
+"id": "megaluh",
+"n": "Kelompok Penjual Jamu Tradisional Tiga Varian, Desa Megaluh",
+"k": "Megaluh, Kab. Jombang",
+"ng": "Indonesia",
+"s": "nas",
+"t": "kom",
+"lat": -7.5135,
+"lon": 112.1886,
+"p": "kec",
+"a": [
+{
+"d": "",
+"j": "PkM",
+"x": "Pemberdayaan UMKM jamu melalui inovasi mesin jamu instan",
+"g": [
+8,
+9
+],
+"src": [
+"TIMES Indonesia",
+"https://timesindonesia.co.id/indonesia-positif/568672/unmer-malang-dorong-umkm-jamu-desa-megaluh-naik-kelas-melalui-inovasi-mesin-jamu-instan"
+],
+"u": ""
+}
+]
+},
+{
+"id": "pujonkidul",
+"n": "Desa Wisata Café Sawah Pujon Kidul",
+"k": "Pujon, Kab. Malang",
+"ng": "Indonesia",
+"s": "nas",
+"t": "kom",
+"lat": -7.8566,
+"lon": 112.4628,
+"p": "kec",
+"a": [
+{
+"d": "2025-07-28",
+"j": "Kursus musim panas",
+"x": "International Summer Course 2025 bersama mahasiswa dari Kamboja, 28–29 Juli 2025",
+"g": [
+4,
+8,
+17
+],
+"src": [
+"TIMES Indonesia",
+"https://timesindonesia.co.id/indonesia-positif/549515/unmer-malang-melakukan-international-summer-course-2025-bersama-mahasiswa-dari-kamboja"
+],
+"u": ""
+}
+]
+}
+],
+"noloc": [
+{
+"n": "Ikatan Arsitek Indonesia",
+"s": "nas",
+"t": "asos",
+"a": [
+{
+"d": "2026-05-30",
+"j": "Seminar",
+"x": "Seminar/konferensi ilmiah bersama Ikatan Arsitek Indonesia",
+"g": [
+11,
+17
+],
+"src": [
+"Data Monitoring IA Prodi Arsitektur (internal UNMER)",
+""
+],
+"u": "S1 dan S2 Arsitektur"
+}
+]
+},
+{
+"n": "Global Illuminators",
+"s": "int",
+"t": "lain",
+"a": [
+{
+"d": "2022-09-09",
+"j": "MoU",
+"x": "Penandatanganan MoU",
+"g": [
+17
+],
+"src": [
+"Berita OIA UNMER",
+"https://oia.unmer.ac.id/category/news/page/6/"
+],
+"u": ""
+}
+]
+},
+{
+"n": "My Global Workspace",
+"s": "int",
+"t": "ind",
+"a": [
+{
+"d": "2023-11",
+"j": "MoU",
+"x": "Penandatanganan MoU UNMER Malang, My Global Workspace, dan satu perguruan tinggi (tidak disebut)",
+"g": [
+8,
+17
+],
+"src": [
+"Laman OIA UNMER",
+"https://oia.unmer.ac.id/author/oia-adm/page/10/"
+],
+"u": ""
+}
+]
+},
+{
+"n": "Go Study",
+"s": "int",
+"t": "ind",
+"a": [
+{
+"d": "2023-12",
+"j": "Penjajakan",
+"x": "Diskusi kerja sama",
+"g": [
+4,
+17
+],
+"src": [
+"Laman OIA UNMER",
+"https://oia.unmer.ac.id/author/oia-adm/page/10/"
+],
+"u": ""
+}
+]
+},
+{
+"n": "Indonesia Diaspora Global Network Health (IDGNH)",
+"s": "int",
+"t": "lain",
+"a": [
+{
+"d": "2022-12-07",
+"j": "Penjajakan",
+"x": "Diskusi prospek kerja sama",
+"g": [
+3,
+17
+],
+"src": [
+"Berita OIA UNMER",
+"https://oia.unmer.ac.id/category/news/page/3/"
+],
+"u": ""
+}
+]
+},
+{
+"n": "Wesley (AS)",
+"s": "int",
+"t": "lain",
+"a": [
+{
+"d": "2026-02-23",
+"j": "Penjajakan",
+"x": "Diskusi agenda internasional UNMER Malang – Wesley US",
+"g": [
+17
+],
+"src": [
+"Laman OIA UNMER",
+"https://oia.unmer.ac.id/author/oia-adm/"
+],
+"u": ""
+}
+]
+}
+],
+"asOf": "2026-12-11",
+"note": "Disusun dari data Monitoring IA Prodi Arsitektur (hanya lembaga, lokasi, jenis kegiatan, dan tanggal) serta laman OIA UNMER dan berita yang dapat ditelusuri. Pemetaan SDGs adalah penilaian tim penyusun."
+}
