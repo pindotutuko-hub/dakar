@@ -786,16 +786,19 @@ const okUrl = (u, hosts) => { try { const x = new URL(u); return x.protocol === 
 async function jget(url){ const ctl = new AbortController(), tm = setTimeout(() => ctl.abort(), 10000); try { const r = await fetch(url, {signal: ctl.signal}); if(!r.ok) throw new Error('HTTP ' + r.status); return await r.json(); } finally { clearTimeout(tm); } }
 async function commonsPhotos(l){
   const base = 'https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&prop=imageinfo&iiprop=url%7Cextmetadata&iiurlwidth=640&iiextmetadatafilter=LicenseShortName%7CArtist';
-  const pick = j => (j && j.query ? Object.values(j.query.pages) : []).filter(pg => pg.imageinfo && pg.imageinfo[0]).sort((x, y) => (x.index || 0) - (y.index || 0)).map(pg => { const ii = pg.imageinfo[0], m = ii.extmetadata || {}; return {thumb: ii.thumburl || ii.url, page: ii.descriptionurl, title: pg.title.replace(/^File:/, ''), artist: stripHtml(m.Artist && m.Artist.value), lic: stripHtml(m.LicenseShortName && m.LicenseShortName.value)}; }).filter(x => okUrl(x.thumb, ['upload.wikimedia.org']) && okUrl(x.page, ['commons.wikimedia.org']));
+  const pick = j => (j && j.query ? Object.values(j.query.pages) : []).filter(pg => pg.imageinfo && pg.imageinfo[0]).sort((x, y) => (x.index || 0) - (y.index || 0)).map(pg => { const ii = pg.imageinfo[0], m = ii.extmetadata || {}; return {thumb: ii.thumburl || ii.url, page: ii.descriptionurl, title: pg.title.replace(/^File:/, ''), artist: stripHtml(m.Artist && m.Artist.value), lic: stripHtml(m.LicenseShortName && m.LicenseShortName.value)}; }).filter(x => okUrl(x.thumb, ['upload.wikimedia.org', 'thumb.wikimedia.org']) && okUrl(x.page, ['commons.wikimedia.org']));
   let items = pick(await jget(base + '&generator=search&gsrnamespace=6&gsrlimit=5&gsrsearch=' + encodeURIComponent(l.q + ' filetype:bitmap'))), mode = 'nama';
   if(!items.length){ items = pick(await jget(base + `&generator=geosearch&ggsnamespace=6&ggslimit=5&ggsradius=10000&ggscoord=${l.lat}%7C${l.lon}`)); mode = 'sekitar'; }
   return {mode, items};
 }
 async function wikiSummary(l){
   for(const lang of [...new Set([l.lang, 'en'])]){
-    const j = await jget(`https://${lang}.wikipedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrlimit=1&gsrsearch=${encodeURIComponent(l.w)}&prop=extracts%7Cinfo&exintro=1&explaintext=1&exsentences=3&inprop=url`);
-    const pg = j && j.query ? Object.values(j.query.pages)[0] : null;
-    if(pg && pg.extract && okUrl(pg.fullurl, ['wikipedia.org'])) return {lang, title: pg.title, extract: pg.extract, url: pg.fullurl};
+    const api = `https://${lang}.wikipedia.org/w/api.php?action=query&format=json&origin=*&prop=extracts%7Cinfo%7Cpageprops&ppprop=disambiguation&exintro=1&explaintext=1&exsentences=3&inprop=url`;
+    for(const q of [`&redirects=1&titles=${encodeURIComponent(l.w)}`, `&generator=search&gsrlimit=1&gsrsearch=${encodeURIComponent(l.w)}`]){
+      const j = await jget(api + q);
+      const pg = j && j.query && j.query.pages ? Object.values(j.query.pages).find(p => !('missing' in p) && !('invalid' in p) && !(p.pageprops && 'disambiguation' in p.pageprops)) : null;
+      if(pg && pg.extract && okUrl(pg.fullurl, ['wikipedia.org'])) return {lang, title: pg.title, extract: pg.extract, url: pg.fullurl};
+    }
   }
   return null;
 }
