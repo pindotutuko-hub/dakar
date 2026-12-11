@@ -40,3 +40,7 @@ Skenario tersimpan memakai `localStorage` peramban masing-masing.
 - **Jaringan UNMER**: peta mitra kerja sama internasional dan nasional UNMER Malang (`data/kerjasama.json`). Klik titik atau baris tabel untuk melihat kegiatan, unit pelaksana, SDGs, dan sumber. Data dari Monitoring IA Prodi Arsitektur (hanya lembaga, lokasi, jenis kegiatan, tanggal) serta laman OIA UNMER dan berita yang dapat ditelusuri. Data dibangun dari `build/kerjasama_data.py`.
 - **SDGs**: rekap kontribusi kegiatan kerja sama dan program usulan KBRI Dakar terhadap 17 SDGs. Ikon resmi PBB dimuat dari `assets/sdg/sdg-01.png` … `sdg-17.png` bila tersedia; tanpa berkas itu tampil label teks.
 - **Naskah**: baca, buka, dan unduh naskah akademik PDF; daftar isi membuka PDF di halaman bab.
+
+## Bahasa
+
+Portal tersedia dalam empat bahasa: Indonesia (`/`), Inggris (`/en/`), Portugis (`/pt/`), dan Prancis (`/fr/`). Pemilih bahasa ada di samping kotak pencarian dan mempertahankan bagian yang sedang dibuka. Naskah akademik (PDF) hanya tersedia dalam bahasa Indonesia; judul karya, kegiatan, dan berita pada menu SDGs ditampilkan dalam bahasa aslinya.
